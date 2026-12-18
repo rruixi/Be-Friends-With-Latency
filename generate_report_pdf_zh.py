@@ -38,70 +38,70 @@ CONTENT_W = PAGE_W - MARGIN_L - MARGIN_R
 def build_styles():
     s = {}
     s["title"] = ParagraphStyle(
-        "TitleZH", fontName="MSYH-Bold", fontSize=16.0, leading=21.5,
-        alignment=TA_CENTER, textColor=NAVY, spaceAfter=5,
+        "TitleZH", fontName="MSYH-Bold", fontSize=15.5, leading=22.0,
+        alignment=TA_CENTER, textColor=NAVY, spaceAfter=6, wordWrap="CJK",
     )
     s["subtitle"] = ParagraphStyle(
-        "SubtitleZH", fontName="MSYH", fontSize=10.0, leading=14.0,
-        alignment=TA_CENTER, textColor=SLATE, spaceAfter=8,
+        "SubtitleZH", fontName="MSYH", fontSize=9.8, leading=14.5,
+        alignment=TA_CENTER, textColor=SLATE, spaceAfter=8, wordWrap="CJK",
     )
     s["author"] = ParagraphStyle(
         "AuthorZH", fontName="MSYH-Bold", fontSize=10.5, leading=14.0,
-        alignment=TA_CENTER, textColor=colors.black, spaceAfter=2,
+        alignment=TA_CENTER, textColor=colors.black, spaceAfter=2, wordWrap="CJK",
     )
     s["affiliation"] = ParagraphStyle(
-        "AffZH", fontName="MSYH", fontSize=9.0, leading=12.5,
-        alignment=TA_CENTER, textColor=MUTED, spaceAfter=10,
+        "AffZH", fontName="MSYH", fontSize=9.0, leading=13.0,
+        alignment=TA_CENTER, textColor=MUTED, spaceAfter=10, wordWrap="CJK",
     )
     s["abstract_body"] = ParagraphStyle(
-        "AbsZH", fontName="MSYH", fontSize=8.9, leading=13.4,
-        alignment=TA_JUSTIFY, textColor=colors.HexColor("#1E293B"),
+        "AbsZH", fontName="MSYH", fontSize=8.8, leading=14.0,
+        alignment=TA_JUSTIFY, textColor=colors.HexColor("#1E293B"), wordWrap="CJK",
     )
     s["h1"] = ParagraphStyle(
-        "H1ZH", fontName="MSYH-Bold", fontSize=11.8, leading=16.0,
-        textColor=NAVY, spaceBefore=11, spaceAfter=4.5, keepWithNext=True,
+        "H1ZH", fontName="MSYH-Bold", fontSize=11.8, leading=16.5,
+        textColor=NAVY, spaceBefore=12, spaceAfter=5.0, keepWithNext=True, wordWrap="CJK",
     )
     s["h2"] = ParagraphStyle(
-        "H2ZH", fontName="MSYH-Bold", fontSize=10.0, leading=14.0,
-        textColor=SLATE, spaceBefore=7, spaceAfter=3.0, keepWithNext=True,
+        "H2ZH", fontName="MSYH-Bold", fontSize=10.0, leading=14.5,
+        textColor=SLATE, spaceBefore=8, spaceAfter=3.5, keepWithNext=True, wordWrap="CJK",
     )
     s["body"] = ParagraphStyle(
-        "BodyZH", fontName="MSYH", fontSize=9.2, leading=14.2,
-        alignment=TA_JUSTIFY, textColor=colors.HexColor("#0F172A"), spaceAfter=5.0,
+        "BodyZH", fontName="MSYH", fontSize=9.2, leading=15.0,
+        alignment=TA_JUSTIFY, textColor=colors.HexColor("#0F172A"), spaceAfter=5.5, wordWrap="CJK",
     )
     s["bullet"] = ParagraphStyle(
-        "BulletZH", fontName="MSYH", fontSize=9.0, leading=13.8,
+        "BulletZH", fontName="MSYH", fontSize=9.0, leading=14.5,
         alignment=TA_JUSTIFY, leftIndent=14, firstLineIndent=-9,
-        textColor=colors.HexColor("#0F172A"), spaceAfter=3.2,
+        textColor=colors.HexColor("#0F172A"), spaceAfter=3.8, wordWrap="CJK",
     )
     s["eq"] = ParagraphStyle(
-        "EqZH", fontName="Times-Italic", fontSize=9.8, leading=13.5,
+        "EqZH", fontName="Times-Italic", fontSize=9.8, leading=14.0,
         alignment=TA_CENTER, textColor=colors.HexColor("#0F172A"), spaceBefore=3, spaceAfter=4,
     )
     s["caption"] = ParagraphStyle(
-        "CapZH", fontName="MSYH", fontSize=8.2, leading=11.8,
-        alignment=TA_JUSTIFY, textColor=SLATE, spaceBefore=3, spaceAfter=7,
+        "CapZH", fontName="MSYH", fontSize=8.2, leading=12.4,
+        alignment=TA_JUSTIFY, textColor=SLATE, spaceBefore=3, spaceAfter=8, wordWrap="CJK",
     )
     s["th"] = ParagraphStyle(
-        "THZH", fontName="MSYH-Bold", fontSize=7.8, leading=10.2,
-        alignment=TA_CENTER, textColor=colors.white,
+        "THZH", fontName="MSYH-Bold", fontSize=7.6, leading=10.5,
+        alignment=TA_CENTER, textColor=colors.white, wordWrap="CJK",
     )
     s["td"] = ParagraphStyle(
-        "TDZH", fontName="MSYH", fontSize=7.8, leading=10.2,
-        alignment=TA_CENTER, textColor=colors.HexColor("#0F172A"),
+        "TDZH", fontName="MSYH", fontSize=7.6, leading=10.5,
+        alignment=TA_CENTER, textColor=colors.HexColor("#0F172A"), wordWrap="CJK",
     )
     s["td_left"] = ParagraphStyle(
-        "TDLeftZH", fontName="MSYH", fontSize=7.8, leading=10.2,
-        alignment=TA_LEFT, textColor=colors.HexColor("#0F172A"),
+        "TDLeftZH", fontName="MSYH", fontSize=7.6, leading=10.5,
+        alignment=TA_LEFT, textColor=colors.HexColor("#0F172A"), wordWrap="CJK",
     )
     s["td_bold"] = ParagraphStyle(
-        "TDBoldZH", fontName="MSYH-Bold", fontSize=7.8, leading=10.2,
-        alignment=TA_CENTER, textColor=NAVY,
+        "TDBoldZH", fontName="MSYH-Bold", fontSize=7.6, leading=10.5,
+        alignment=TA_CENTER, textColor=NAVY, wordWrap="CJK",
     )
     s["ref"] = ParagraphStyle(
-        "RefZH", fontName="MSYH", fontSize=8.3, leading=11.8,
+        "RefZH", fontName="MSYH", fontSize=8.3, leading=12.4,
         alignment=TA_JUSTIFY, leftIndent=16, firstLineIndent=-16,
-        textColor=colors.HexColor("#1E293B"), spaceAfter=3.0,
+        textColor=colors.HexColor("#1E293B"), spaceAfter=3.5, wordWrap="CJK",
     )
     return s
 
