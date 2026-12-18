@@ -1,0 +1,15 @@
+# Python & cache
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+
+# Scratch / exploratory legacy folders (keep FlappyTransformer_Archive & WindPendulum_Stage2)
+flappy_latency/
+flappy_transformer/
+pixel_racer/
+
+# Large binary datasets / checkpoints (>10MB) if any
+WindPendulum_Stage2/data/
+*.npz
+*.pt

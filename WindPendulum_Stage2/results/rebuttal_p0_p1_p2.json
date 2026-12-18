@@ -1,0 +1,1239 @@
+{
+  "seeds": [
+    42,
+    123,
+    777
+  ],
+  "deterministic_controls": {
+    "30": [
+      {
+        "mean_return": 2966.878662109375,
+        "survival_rate": 0.984375,
+        "mean_survival_s": 19.737802734375002,
+        "mean_theta_deg": 23.843148788666088,
+        "mean_margin_deg": 1.938201500114049,
+        "mean_eff_delay_ms": 30.000001907348633,
+        "p95_eff_delay_ms": 30.0,
+        "late_rate": 0.0
+      },
+      {
+        "mean_return": 2757.307373046875,
+        "survival_rate": 0.9296875,
+        "mean_survival_s": 18.671904296875,
+        "mean_theta_deg": 23.187308901919586,
+        "mean_margin_deg": 2.5885021034436706,
+        "mean_eff_delay_ms": 30.000001907348633,
+        "p95_eff_delay_ms": 30.0,
+        "late_rate": 0.0
+      },
+      {
+        "mean_return": 2715.0751953125,
+        "survival_rate": 0.888671875,
+        "mean_survival_s": 17.971640625,
+        "mean_theta_deg": 23.131480643191193,
+        "mean_margin_deg": 2.6361162059214758,
+        "mean_eff_delay_ms": 30.000001907348633,
+        "p95_eff_delay_ms": 30.0,
+        "late_rate": 0.0
+      }
+    ],
+    "35": [
+      {
+        "mean_return": 2918.24951171875,
+        "survival_rate": 0.9921875,
+        "mean_survival_s": 19.849814453125,
+        "mean_theta_deg": 23.57666383555616,
+        "mean_margin_deg": 2.2048522987547585,
+        "mean_eff_delay_ms": 35.0,
+        "p95_eff_delay_ms": 35.0,
+        "late_rate": 0.0
+      },
+      {
+        "mean_return": 2516.6728515625,
+        "survival_rate": 0.8515625,
+        "mean_survival_s": 17.194384765625,
+        "mean_theta_deg": 22.711729660200767,
+        "mean_margin_deg": 3.056304534462194,
+        "mean_eff_delay_ms": 35.0,
+        "p95_eff_delay_ms": 35.0,
+        "late_rate": 0.0
+      },
+      {
+        "mean_return": 2883.26611328125,
+        "survival_rate": 0.982421875,
+        "mean_survival_s": 19.692148437500002,
+        "mean_theta_deg": 23.440707212579767,
+        "mean_margin_deg": 2.337907158550957,
+        "mean_eff_delay_ms": 35.0,
+        "p95_eff_delay_ms": 35.0,
+        "late_rate": 0.0
+      }
+    ],
+    "45": [
+      {
+        "mean_return": 2777.92724609375,
+        "survival_rate": 0.96875,
+        "mean_survival_s": 19.562373046875,
+        "mean_theta_deg": 23.15864772061492,
+        "mean_margin_deg": 2.6226970186365164,
+        "mean_eff_delay_ms": 45.000003814697266,
+        "p95_eff_delay_ms": 45.0,
+        "late_rate": 0.0
+      },
+      {
+        "mean_return": 2614.03466796875,
+        "survival_rate": 0.921875,
+        "mean_survival_s": 18.59626953125,
+        "mean_theta_deg": 22.782746552095976,
+        "mean_margin_deg": 2.9959685643250054,
+        "mean_eff_delay_ms": 45.000003814697266,
+        "p95_eff_delay_ms": 45.0,
+        "late_rate": 0.0
+      },
+      {
+        "mean_return": 2659.1181640625,
+        "survival_rate": 0.912109375,
+        "mean_survival_s": 18.663339843750002,
+        "mean_theta_deg": 22.818736526380064,
+        "mean_margin_deg": 2.953810502333571,
+        "mean_eff_delay_ms": 45.000003814697266,
+        "p95_eff_delay_ms": 45.0,
+        "late_rate": 0.0
+      }
+    ],
+    "60": [
+      {
+        "mean_return": 2443.448486328125,
+        "survival_rate": 0.853515625,
+        "mean_survival_s": 18.18263671875,
+        "mean_theta_deg": 22.406630232618173,
+        "mean_margin_deg": 3.3733010843618905,
+        "mean_eff_delay_ms": 60.000003814697266,
+        "p95_eff_delay_ms": 60.0,
+        "late_rate": 0.0
+      },
+      {
+        "mean_return": 2393.869140625,
+        "survival_rate": 0.9375,
+        "mean_survival_s": 18.7919921875,
+        "mean_theta_deg": 21.607173665741108,
+        "mean_margin_deg": 4.168764125008616,
+        "mean_eff_delay_ms": 60.000003814697266,
+        "p95_eff_delay_ms": 60.0,
+        "late_rate": 0.0
+      },
+      {
+        "mean_return": 1957.0037841796875,
+        "survival_rate": 0.642578125,
+        "mean_survival_s": 14.48001953125,
+        "mean_theta_deg": 22.14519449685218,
+        "mean_margin_deg": 3.6279561498293535,
+        "mean_eff_delay_ms": 60.000003814697266,
+        "p95_eff_delay_ms": 60.0,
+        "late_rate": 0.0
+      }
+    ],
+    "80": [
+      {
+        "mean_return": 1459.789306640625,
+        "survival_rate": 0.279296875,
+        "mean_survival_s": 11.827197265625001,
+        "mean_theta_deg": 20.83943478982229,
+        "mean_margin_deg": 4.927494835185836,
+        "mean_eff_delay_ms": 80.0,
+        "p95_eff_delay_ms": 80.0,
+        "late_rate": 0.0
+      },
+      {
+        "mean_return": 1335.6187744140625,
+        "survival_rate": 0.5078125,
+        "mean_survival_s": 11.356533203125,
+        "mean_theta_deg": 19.83436391571845,
+        "mean_margin_deg": 5.913919292855541,
+        "mean_eff_delay_ms": 80.0,
+        "p95_eff_delay_ms": 80.0,
+        "late_rate": 0.0
+      },
+      {
+        "mean_return": 1604.142822265625,
+        "survival_rate": 0.37109375,
+        "mean_survival_s": 12.895390625000001,
+        "mean_theta_deg": 21.191081956598516,
+        "mean_margin_deg": 4.581243517853918,
+        "mean_eff_delay_ms": 80.0,
+        "p95_eff_delay_ms": 80.0,
+        "late_rate": 0.0
+      }
+    ]
+  },
+  "distributions": {
+    "sinusoidal": {
+      "static_unbuffered": [
+        {
+          "mean_return": 1533.404296875,
+          "survival_rate": 0.208984375,
+          "mean_survival_s": 10.222275390625,
+          "mean_theta_deg": 23.272829700517313,
+          "mean_margin_deg": 2.500514325895097,
+          "mean_eff_delay_ms": 30.0000057220459,
+          "p95_eff_delay_ms": 45.0,
+          "late_rate": 0.0
+        },
+        {
+          "mean_return": 1459.27392578125,
+          "survival_rate": 0.298828125,
+          "mean_survival_s": 9.94482421875,
+          "mean_theta_deg": 21.441275200990667,
+          "mean_margin_deg": 4.3100491493112685,
+          "mean_eff_delay_ms": 30.0000057220459,
+          "p95_eff_delay_ms": 45.0,
+          "late_rate": 0.0
+        },
+        {
+          "mean_return": 1012.95166015625,
+          "survival_rate": 0.123046875,
+          "mean_survival_s": 6.813154296875,
+          "mean_theta_deg": 19.95678481130717,
+          "mean_margin_deg": 5.767023268149723,
+          "mean_eff_delay_ms": 30.0000057220459,
+          "p95_eff_delay_ms": 45.0,
+          "late_rate": 0.0
+        }
+      ],
+      "jitter_dr_unbuffered": [
+        {
+          "mean_return": 699.6732177734375,
+          "survival_rate": 0.052734375,
+          "mean_survival_s": 4.818798828125,
+          "mean_theta_deg": 17.76517518213601,
+          "mean_margin_deg": 7.923003215515513,
+          "mean_eff_delay_ms": 30.0000057220459,
+          "p95_eff_delay_ms": 45.0,
+          "late_rate": 0.0
+        },
+        {
+          "mean_return": 2564.27392578125,
+          "survival_rate": 0.765625,
+          "mean_survival_s": 17.374423828125,
+          "mean_theta_deg": 23.525244463937014,
+          "mean_margin_deg": 2.2543572964155993,
+          "mean_eff_delay_ms": 30.0000057220459,
+          "p95_eff_delay_ms": 45.0,
+          "late_rate": 0.0
+        },
+        {
+          "mean_return": 483.23974609375,
+          "survival_rate": 0.07421875,
+          "mean_survival_s": 3.450703125,
+          "mean_theta_deg": 15.604188706108602,
+          "mean_margin_deg": 10.06259583151515,
+          "mean_eff_delay_ms": 30.0000057220459,
+          "p95_eff_delay_ms": 45.0,
+          "late_rate": 0.0
+        }
+      ],
+      "buffer_sweep": {
+        "30": [
+          {
+            "mean_return": 1517.821044921875,
+            "survival_rate": 0.208984375,
+            "mean_survival_s": 10.11869140625,
+            "mean_theta_deg": 23.249957104534236,
+            "mean_margin_deg": 2.523292793333678,
+            "mean_eff_delay_ms": 34.83140182495117,
+            "p95_eff_delay_ms": 45.0,
+            "late_rate": 0.44654202461242676
+          },
+          {
+            "mean_return": 1427.306884765625,
+            "survival_rate": 0.2890625,
+            "mean_survival_s": 9.732041015625,
+            "mean_theta_deg": 21.32839607967245,
+            "mean_margin_deg": 4.421196817674886,
+            "mean_eff_delay_ms": 34.83140182495117,
+            "p95_eff_delay_ms": 45.0,
+            "late_rate": 0.44654202461242676
+          },
+          {
+            "mean_return": 991.551025390625,
+            "survival_rate": 0.119140625,
+            "mean_survival_s": 6.676103515625,
+            "mean_theta_deg": 19.777162788966884,
+            "mean_margin_deg": 5.941176016512123,
+            "mean_eff_delay_ms": 34.83140182495117,
+            "p95_eff_delay_ms": 45.0,
+            "late_rate": 0.44654202461242676
+          }
+        ],
+        "35": [
+          {
+            "mean_return": 2533.060546875,
+            "survival_rate": 0.759765625,
+            "mean_survival_s": 17.239179687500002,
+            "mean_theta_deg": 23.433258891289867,
+            "mean_margin_deg": 2.3466229068187165,
+            "mean_eff_delay_ms": 37.59869384765625,
+            "p95_eff_delay_ms": 45.0,
+            "late_rate": 0.33348098397254944
+          },
+          {
+            "mean_return": 1894.642822265625,
+            "survival_rate": 0.544921875,
+            "mean_survival_s": 12.952216796875,
+            "mean_theta_deg": 22.28873775244917,
+            "mean_margin_deg": 3.4694718554229627,
+            "mean_eff_delay_ms": 37.59869384765625,
+            "p95_eff_delay_ms": 45.0,
+            "late_rate": 0.33348098397254944
+          },
+          {
+            "mean_return": 2326.32177734375,
+            "survival_rate": 0.72265625,
+            "mean_survival_s": 15.9375,
+            "mean_theta_deg": 22.05367679216318,
+            "mean_margin_deg": 3.698259286956295,
+            "mean_eff_delay_ms": 37.59869384765625,
+            "p95_eff_delay_ms": 45.0,
+            "late_rate": 0.33348098397254944
+          }
+        ],
+        "40": [
+          {
+            "mean_return": 2818.6474609375,
+            "survival_rate": 0.974609375,
+            "mean_survival_s": 19.6863671875,
+            "mean_theta_deg": 23.268642794556097,
+            "mean_margin_deg": 2.51276085507693,
+            "mean_eff_delay_ms": 40.93128204345703,
+            "p95_eff_delay_ms": 45.0,
+            "late_rate": 0.18625684082508087
+          },
+          {
+            "mean_return": 2537.068359375,
+            "survival_rate": 0.876953125,
+            "mean_survival_s": 17.887216796875002,
+            "mean_theta_deg": 22.844243867835477,
+            "mean_margin_deg": 2.933871045712188,
+            "mean_eff_delay_ms": 40.93128204345703,
+            "p95_eff_delay_ms": 45.0,
+            "late_rate": 0.18625684082508087
+          },
+          {
+            "mean_return": 2750.38818359375,
+            "survival_rate": 0.97265625,
+            "mean_survival_s": 19.5134765625,
+            "mean_theta_deg": 22.86428705795488,
+            "mean_margin_deg": 2.909894520404505,
+            "mean_eff_delay_ms": 40.93128204345703,
+            "p95_eff_delay_ms": 45.0,
+            "late_rate": 0.18625684082508087
+          }
+        ],
+        "45": [
+          {
+            "mean_return": 2777.92724609375,
+            "survival_rate": 0.96875,
+            "mean_survival_s": 19.562373046875,
+            "mean_theta_deg": 23.15864772061492,
+            "mean_margin_deg": 2.6226970186365164,
+            "mean_eff_delay_ms": 45.000003814697266,
+            "p95_eff_delay_ms": 45.0,
+            "late_rate": 0.0
+          },
+          {
+            "mean_return": 2614.03466796875,
+            "survival_rate": 0.921875,
+            "mean_survival_s": 18.59626953125,
+            "mean_theta_deg": 22.782746552095976,
+            "mean_margin_deg": 2.9959685643250054,
+            "mean_eff_delay_ms": 45.000003814697266,
+            "p95_eff_delay_ms": 45.0,
+            "late_rate": 0.0
+          },
+          {
+            "mean_return": 2659.1181640625,
+            "survival_rate": 0.912109375,
+            "mean_survival_s": 18.663339843750002,
+            "mean_theta_deg": 22.818736526380064,
+            "mean_margin_deg": 2.953810502333571,
+            "mean_eff_delay_ms": 45.000003814697266,
+            "p95_eff_delay_ms": 45.0,
+            "late_rate": 0.0
+          }
+        ],
+        "50": [
+          {
+            "mean_return": 2678.16015625,
+            "survival_rate": 0.93359375,
+            "mean_survival_s": 19.188095703125,
+            "mean_theta_deg": 22.94426857313573,
+            "mean_margin_deg": 2.837001034034836,
+            "mean_eff_delay_ms": 50.000003814697266,
+            "p95_eff_delay_ms": 50.0,
+            "late_rate": 0.0
+          },
+          {
+            "mean_return": 2603.15869140625,
+            "survival_rate": 0.953125,
+            "mean_survival_s": 19.099951171875002,
+            "mean_theta_deg": 22.450179518766177,
+            "mean_margin_deg": 3.328860671970614,
+            "mean_eff_delay_ms": 50.000003814697266,
+            "p95_eff_delay_ms": 50.0,
+            "late_rate": 0.0
+          },
+          {
+            "mean_return": 1877.1126708984375,
+            "survival_rate": 0.609375,
+            "mean_survival_s": 13.319443359375,
+            "mean_theta_deg": 22.205421397406063,
+            "mean_margin_deg": 3.558974867750221,
+            "mean_eff_delay_ms": 50.000003814697266,
+            "p95_eff_delay_ms": 50.0,
+            "late_rate": 0.0
+          }
+        ],
+        "55": [
+          {
+            "mean_return": 2602.705078125,
+            "survival_rate": 0.966796875,
+            "mean_survival_s": 19.48408203125,
+            "mean_theta_deg": 22.424402384838547,
+            "mean_margin_deg": 3.356807031289956,
+            "mean_eff_delay_ms": 55.000003814697266,
+            "p95_eff_delay_ms": 55.0,
+            "late_rate": 0.0
+          },
+          {
+            "mean_return": 2568.472412109375,
+            "survival_rate": 0.95703125,
+            "mean_survival_s": 19.207890625,
+            "mean_theta_deg": 22.310671197421375,
+            "mean_margin_deg": 3.4680259897530354,
+            "mean_eff_delay_ms": 55.000003814697266,
+            "p95_eff_delay_ms": 55.0,
+            "late_rate": 0.0
+          },
+          {
+            "mean_return": 1863.259765625,
+            "survival_rate": 0.611328125,
+            "mean_survival_s": 13.540234375,
+            "mean_theta_deg": 22.00522855283299,
+            "mean_margin_deg": 3.760726916444762,
+            "mean_eff_delay_ms": 55.000003814697266,
+            "p95_eff_delay_ms": 55.0,
+            "late_rate": 0.0
+          }
+        ],
+        "60": [
+          {
+            "mean_return": 2443.448486328125,
+            "survival_rate": 0.853515625,
+            "mean_survival_s": 18.18263671875,
+            "mean_theta_deg": 22.406630232618173,
+            "mean_margin_deg": 3.3733010843618905,
+            "mean_eff_delay_ms": 60.000003814697266,
+            "p95_eff_delay_ms": 60.0,
+            "late_rate": 0.0
+          },
+          {
+            "mean_return": 2393.869140625,
+            "survival_rate": 0.9375,
+            "mean_survival_s": 18.7919921875,
+            "mean_theta_deg": 21.607173665741108,
+            "mean_margin_deg": 4.168764125008616,
+            "mean_eff_delay_ms": 60.000003814697266,
+            "p95_eff_delay_ms": 60.0,
+            "late_rate": 0.0
+          },
+          {
+            "mean_return": 1957.0037841796875,
+            "survival_rate": 0.642578125,
+            "mean_survival_s": 14.48001953125,
+            "mean_theta_deg": 22.14519449685218,
+            "mean_margin_deg": 3.6279561498293535,
+            "mean_eff_delay_ms": 60.000003814697266,
+            "p95_eff_delay_ms": 60.0,
+            "late_rate": 0.0
+          }
+        ],
+        "70": [
+          {
+            "mean_return": 1799.1136474609375,
+            "survival_rate": 0.42578125,
+            "mean_survival_s": 13.69009765625,
+            "mean_theta_deg": 21.940676434987196,
+            "mean_margin_deg": 3.836838275687153,
+            "mean_eff_delay_ms": 70.0,
+            "p95_eff_delay_ms": 70.0,
+            "late_rate": 0.0
+          },
+          {
+            "mean_return": 2272.55224609375,
+            "survival_rate": 0.935546875,
+            "mean_survival_s": 18.94171875,
+            "mean_theta_deg": 21.08516621313913,
+            "mean_margin_deg": 4.693435778273724,
+            "mean_eff_delay_ms": 70.0,
+            "p95_eff_delay_ms": 70.0,
+            "late_rate": 0.0
+          },
+          {
+            "mean_return": 2317.929931640625,
+            "survival_rate": 0.873046875,
+            "mean_survival_s": 18.390146484375002,
+            "mean_theta_deg": 21.5760621540717,
+            "mean_margin_deg": 4.2011989858297145,
+            "mean_eff_delay_ms": 70.0,
+            "p95_eff_delay_ms": 70.0,
+            "late_rate": 0.0
+          }
+        ],
+        "80": [
+          {
+            "mean_return": 1459.789306640625,
+            "survival_rate": 0.279296875,
+            "mean_survival_s": 11.827197265625001,
+            "mean_theta_deg": 20.83943478982229,
+            "mean_margin_deg": 4.927494835185836,
+            "mean_eff_delay_ms": 80.0,
+            "p95_eff_delay_ms": 80.0,
+            "late_rate": 0.0
+          },
+          {
+            "mean_return": 1335.6187744140625,
+            "survival_rate": 0.5078125,
+            "mean_survival_s": 11.356533203125,
+            "mean_theta_deg": 19.83436391571845,
+            "mean_margin_deg": 5.913919292855541,
+            "mean_eff_delay_ms": 80.0,
+            "p95_eff_delay_ms": 80.0,
+            "late_rate": 0.0
+          },
+          {
+            "mean_return": 1604.142822265625,
+            "survival_rate": 0.37109375,
+            "mean_survival_s": 12.895390625000001,
+            "mean_theta_deg": 21.191081956598516,
+            "mean_margin_deg": 4.581243517853918,
+            "mean_eff_delay_ms": 80.0,
+            "p95_eff_delay_ms": 80.0,
+            "late_rate": 0.0
+          }
+        ]
+      }
+    },
+    "ar1": {
+      "static_unbuffered": [
+        {
+          "mean_return": 1882.3843994140625,
+          "survival_rate": 0.388671875,
+          "mean_survival_s": 12.543750000000001,
+          "mean_theta_deg": 23.417363333543953,
+          "mean_margin_deg": 2.35943079217296,
+          "mean_eff_delay_ms": 29.92894744873047,
+          "p95_eff_delay_ms": 45.0,
+          "late_rate": 0.0
+        },
+        {
+          "mean_return": 1820.051025390625,
+          "survival_rate": 0.451171875,
+          "mean_survival_s": 12.37353515625,
+          "mean_theta_deg": 22.09368462522653,
+          "mean_margin_deg": 3.6624375060805168,
+          "mean_eff_delay_ms": 29.92894744873047,
+          "p95_eff_delay_ms": 45.0,
+          "late_rate": 0.0
+        },
+        {
+          "mean_return": 1423.6558837890625,
+          "survival_rate": 0.25,
+          "mean_survival_s": 9.512119140625,
+          "mean_theta_deg": 21.030102935597778,
+          "mean_margin_deg": 4.703993970070094,
+          "mean_eff_delay_ms": 29.92894744873047,
+          "p95_eff_delay_ms": 45.0,
+          "late_rate": 0.0
+        }
+      ],
+      "jitter_dr_unbuffered": [
+        {
+          "mean_return": 862.3169555664062,
+          "survival_rate": 0.111328125,
+          "mean_survival_s": 5.875791015625,
+          "mean_theta_deg": 18.00666335043098,
+          "mean_margin_deg": 7.68073640565516,
+          "mean_eff_delay_ms": 29.92894744873047,
+          "p95_eff_delay_ms": 45.0,
+          "late_rate": 0.0
+        },
+        {
+          "mean_return": 2614.7861328125,
+          "survival_rate": 0.794921875,
+          "mean_survival_s": 17.73134765625,
+          "mean_theta_deg": 23.543160050129956,
+          "mean_margin_deg": 2.236935618277012,
+          "mean_eff_delay_ms": 29.92894744873047,
+          "p95_eff_delay_ms": 45.0,
+          "late_rate": 0.0
+        },
+        {
+          "mean_return": 360.2894592285156,
+          "survival_rate": 0.076171875,
+          "mean_survival_s": 2.6780859375,
+          "mean_theta_deg": 14.462628454273105,
+          "mean_margin_deg": 11.195199997801467,
+          "mean_eff_delay_ms": 29.92894744873047,
+          "p95_eff_delay_ms": 45.0,
+          "late_rate": 0.0
+        }
+      ],
+      "buffer_sweep": {
+        "30": [
+          {
+            "mean_return": 1876.9736328125,
+            "survival_rate": 0.38671875,
+            "mean_survival_s": 12.507138671875,
+            "mean_theta_deg": 23.41971462616573,
+            "mean_margin_deg": 2.357179391067794,
+            "mean_eff_delay_ms": 33.82115936279297,
+            "p95_eff_delay_ms": 45.0,
+            "late_rate": 0.3986279368400574
+          },
+          {
+            "mean_return": 1785.5123291015625,
+            "survival_rate": 0.44140625,
+            "mean_survival_s": 12.14236328125,
+            "mean_theta_deg": 22.06953649141595,
+            "mean_margin_deg": 3.6868123167941764,
+            "mean_eff_delay_ms": 33.82115936279297,
+            "p95_eff_delay_ms": 45.0,
+            "late_rate": 0.3986279368400574
+          },
+          {
+            "mean_return": 1426.74755859375,
+            "survival_rate": 0.2578125,
+            "mean_survival_s": 9.527587890625,
+            "mean_theta_deg": 21.005188113052863,
+            "mean_margin_deg": 4.724075153116755,
+            "mean_eff_delay_ms": 33.82115936279297,
+            "p95_eff_delay_ms": 45.0,
+            "late_rate": 0.3986279368400574
+          }
+        ],
+        "35": [
+          {
+            "mean_return": 2598.6962890625,
+            "survival_rate": 0.794921875,
+            "mean_survival_s": 17.688193359375,
+            "mean_theta_deg": 23.46656289368285,
+            "mean_margin_deg": 2.313875991729913,
+            "mean_eff_delay_ms": 36.82802200317383,
+            "p95_eff_delay_ms": 45.0,
+            "late_rate": 0.22362062335014343
+          },
+          {
+            "mean_return": 1957.70654296875,
+            "survival_rate": 0.580078125,
+            "mean_survival_s": 13.392470703125,
+            "mean_theta_deg": 22.249409523208236,
+            "mean_margin_deg": 3.5113101791838757,
+            "mean_eff_delay_ms": 36.82802200317383,
+            "p95_eff_delay_ms": 45.0,
+            "late_rate": 0.22362062335014343
+          },
+          {
+            "mean_return": 2432.15771484375,
+            "survival_rate": 0.75,
+            "mean_survival_s": 16.65125,
+            "mean_theta_deg": 22.526681052564903,
+            "mean_margin_deg": 3.232043807702741,
+            "mean_eff_delay_ms": 36.82802200317383,
+            "p95_eff_delay_ms": 45.0,
+            "late_rate": 0.22362062335014343
+          }
+        ],
+        "40": [
+          {
+            "mean_return": 2762.369384765625,
+            "survival_rate": 0.951171875,
+            "mean_survival_s": 19.29267578125,
+            "mean_theta_deg": 23.256683133319406,
+            "mean_margin_deg": 2.5245190257331065,
+            "mean_eff_delay_ms": 40.70991516113281,
+            "p95_eff_delay_ms": 45.0,
+            "late_rate": 0.10338721424341202
+          },
+          {
+            "mean_return": 2538.88427734375,
+            "survival_rate": 0.869140625,
+            "mean_survival_s": 17.9055859375,
+            "mean_theta_deg": 22.871650001880152,
+            "mean_margin_deg": 2.906687319702361,
+            "mean_eff_delay_ms": 40.70991516113281,
+            "p95_eff_delay_ms": 45.0,
+            "late_rate": 0.10338721424341202
+          },
+          {
+            "mean_return": 2711.685302734375,
+            "survival_rate": 0.955078125,
+            "mean_survival_s": 19.241982421875,
+            "mean_theta_deg": 22.81445058267588,
+            "mean_margin_deg": 2.960679111317665,
+            "mean_eff_delay_ms": 40.70991516113281,
+            "p95_eff_delay_ms": 45.0,
+            "late_rate": 0.10338721424341202
+          }
+        ],
+        "45": [
+          {
+            "mean_return": 2751.188720703125,
+            "survival_rate": 0.955078125,
+            "mean_survival_s": 19.372998046875,
+            "mean_theta_deg": 23.15527702225952,
+            "mean_margin_deg": 2.625984047174585,
+            "mean_eff_delay_ms": 45.19297790527344,
+            "p95_eff_delay_ms": 45.0,
+            "late_rate": 0.03859570622444153
+          },
+          {
+            "mean_return": 2586.00146484375,
+            "survival_rate": 0.908203125,
+            "mean_survival_s": 18.39650390625,
+            "mean_theta_deg": 22.78075725950021,
+            "mean_margin_deg": 2.9977935054938682,
+            "mean_eff_delay_ms": 45.19297790527344,
+            "p95_eff_delay_ms": 45.0,
+            "late_rate": 0.03859570622444153
+          },
+          {
+            "mean_return": 2642.68310546875,
+            "survival_rate": 0.90234375,
+            "mean_survival_s": 18.54740234375,
+            "mean_theta_deg": 22.815592931814567,
+            "mean_margin_deg": 2.9569203728400426,
+            "mean_eff_delay_ms": 45.19297790527344,
+            "p95_eff_delay_ms": 45.0,
+            "late_rate": 0.03859570622444153
+          }
+        ],
+        "50": [
+          {
+            "mean_return": 2678.16015625,
+            "survival_rate": 0.93359375,
+            "mean_survival_s": 19.188095703125,
+            "mean_theta_deg": 22.94426857313573,
+            "mean_margin_deg": 2.837001034034836,
+            "mean_eff_delay_ms": 50.000003814697266,
+            "p95_eff_delay_ms": 50.0,
+            "late_rate": 0.0
+          },
+          {
+            "mean_return": 2603.15869140625,
+            "survival_rate": 0.953125,
+            "mean_survival_s": 19.099951171875002,
+            "mean_theta_deg": 22.450179518766177,
+            "mean_margin_deg": 3.328860671970614,
+            "mean_eff_delay_ms": 50.000003814697266,
+            "p95_eff_delay_ms": 50.0,
+            "late_rate": 0.0
+          },
+          {
+            "mean_return": 1877.1126708984375,
+            "survival_rate": 0.609375,
+            "mean_survival_s": 13.319443359375,
+            "mean_theta_deg": 22.205421397406063,
+            "mean_margin_deg": 3.558974867750221,
+            "mean_eff_delay_ms": 50.000003814697266,
+            "p95_eff_delay_ms": 50.0,
+            "late_rate": 0.0
+          }
+        ],
+        "55": [
+          {
+            "mean_return": 2602.705078125,
+            "survival_rate": 0.966796875,
+            "mean_survival_s": 19.48408203125,
+            "mean_theta_deg": 22.424402384838547,
+            "mean_margin_deg": 3.356807031289956,
+            "mean_eff_delay_ms": 55.000003814697266,
+            "p95_eff_delay_ms": 55.0,
+            "late_rate": 0.0
+          },
+          {
+            "mean_return": 2568.472412109375,
+            "survival_rate": 0.95703125,
+            "mean_survival_s": 19.207890625,
+            "mean_theta_deg": 22.310671197421375,
+            "mean_margin_deg": 3.4680259897530354,
+            "mean_eff_delay_ms": 55.000003814697266,
+            "p95_eff_delay_ms": 55.0,
+            "late_rate": 0.0
+          },
+          {
+            "mean_return": 1863.259765625,
+            "survival_rate": 0.611328125,
+            "mean_survival_s": 13.540234375,
+            "mean_theta_deg": 22.00522855283299,
+            "mean_margin_deg": 3.760726916444762,
+            "mean_eff_delay_ms": 55.000003814697266,
+            "p95_eff_delay_ms": 55.0,
+            "late_rate": 0.0
+          }
+        ],
+        "60": [
+          {
+            "mean_return": 2443.448486328125,
+            "survival_rate": 0.853515625,
+            "mean_survival_s": 18.18263671875,
+            "mean_theta_deg": 22.406630232618173,
+            "mean_margin_deg": 3.3733010843618905,
+            "mean_eff_delay_ms": 60.000003814697266,
+            "p95_eff_delay_ms": 60.0,
+            "late_rate": 0.0
+          },
+          {
+            "mean_return": 2393.869140625,
+            "survival_rate": 0.9375,
+            "mean_survival_s": 18.7919921875,
+            "mean_theta_deg": 21.607173665741108,
+            "mean_margin_deg": 4.168764125008616,
+            "mean_eff_delay_ms": 60.000003814697266,
+            "p95_eff_delay_ms": 60.0,
+            "late_rate": 0.0
+          },
+          {
+            "mean_return": 1957.0037841796875,
+            "survival_rate": 0.642578125,
+            "mean_survival_s": 14.48001953125,
+            "mean_theta_deg": 22.14519449685218,
+            "mean_margin_deg": 3.6279561498293535,
+            "mean_eff_delay_ms": 60.000003814697266,
+            "p95_eff_delay_ms": 60.0,
+            "late_rate": 0.0
+          }
+        ],
+        "70": [
+          {
+            "mean_return": 1799.1136474609375,
+            "survival_rate": 0.42578125,
+            "mean_survival_s": 13.69009765625,
+            "mean_theta_deg": 21.940676434987196,
+            "mean_margin_deg": 3.836838275687153,
+            "mean_eff_delay_ms": 70.0,
+            "p95_eff_delay_ms": 70.0,
+            "late_rate": 0.0
+          },
+          {
+            "mean_return": 2272.55224609375,
+            "survival_rate": 0.935546875,
+            "mean_survival_s": 18.94171875,
+            "mean_theta_deg": 21.08516621313913,
+            "mean_margin_deg": 4.693435778273724,
+            "mean_eff_delay_ms": 70.0,
+            "p95_eff_delay_ms": 70.0,
+            "late_rate": 0.0
+          },
+          {
+            "mean_return": 2317.929931640625,
+            "survival_rate": 0.873046875,
+            "mean_survival_s": 18.390146484375002,
+            "mean_theta_deg": 21.5760621540717,
+            "mean_margin_deg": 4.2011989858297145,
+            "mean_eff_delay_ms": 70.0,
+            "p95_eff_delay_ms": 70.0,
+            "late_rate": 0.0
+          }
+        ],
+        "80": [
+          {
+            "mean_return": 1459.789306640625,
+            "survival_rate": 0.279296875,
+            "mean_survival_s": 11.827197265625001,
+            "mean_theta_deg": 20.83943478982229,
+            "mean_margin_deg": 4.927494835185836,
+            "mean_eff_delay_ms": 80.0,
+            "p95_eff_delay_ms": 80.0,
+            "late_rate": 0.0
+          },
+          {
+            "mean_return": 1335.6187744140625,
+            "survival_rate": 0.5078125,
+            "mean_survival_s": 11.356533203125,
+            "mean_theta_deg": 19.83436391571845,
+            "mean_margin_deg": 5.913919292855541,
+            "mean_eff_delay_ms": 80.0,
+            "p95_eff_delay_ms": 80.0,
+            "late_rate": 0.0
+          },
+          {
+            "mean_return": 1604.142822265625,
+            "survival_rate": 0.37109375,
+            "mean_survival_s": 12.895390625000001,
+            "mean_theta_deg": 21.191081956598516,
+            "mean_margin_deg": 4.581243517853918,
+            "mean_eff_delay_ms": 80.0,
+            "p95_eff_delay_ms": 80.0,
+            "late_rate": 0.0
+          }
+        ]
+      }
+    },
+    "lognormal": {
+      "static_unbuffered": [
+        {
+          "mean_return": 1548.7117919921875,
+          "survival_rate": 0.23828125,
+          "mean_survival_s": 10.35650390625,
+          "mean_theta_deg": 22.61506370042487,
+          "mean_margin_deg": 3.1484743087735194,
+          "mean_eff_delay_ms": 29.833911895751953,
+          "p95_eff_delay_ms": 55.0,
+          "late_rate": 0.0
+        },
+        {
+          "mean_return": 1362.7122802734375,
+          "survival_rate": 0.208984375,
+          "mean_survival_s": 9.30015625,
+          "mean_theta_deg": 21.58946640031785,
+          "mean_margin_deg": 4.159776449834526,
+          "mean_eff_delay_ms": 29.833911895751953,
+          "p95_eff_delay_ms": 55.0,
+          "late_rate": 0.0
+        },
+        {
+          "mean_return": 1187.5938720703125,
+          "survival_rate": 0.16015625,
+          "mean_survival_s": 7.972177734375,
+          "mean_theta_deg": 20.53838566441751,
+          "mean_margin_deg": 5.190205255005683,
+          "mean_eff_delay_ms": 29.833911895751953,
+          "p95_eff_delay_ms": 55.0,
+          "late_rate": 0.0
+        }
+      ],
+      "jitter_dr_unbuffered": [
+        {
+          "mean_return": 873.6439819335938,
+          "survival_rate": 0.109375,
+          "mean_survival_s": 5.94947265625,
+          "mean_theta_deg": 18.195804948926973,
+          "mean_margin_deg": 7.49252798175452,
+          "mean_eff_delay_ms": 29.833911895751953,
+          "p95_eff_delay_ms": 55.0,
+          "late_rate": 0.0
+        },
+        {
+          "mean_return": 1989.4525146484375,
+          "survival_rate": 0.46875,
+          "mean_survival_s": 13.533603515625,
+          "mean_theta_deg": 22.665055562507487,
+          "mean_margin_deg": 3.101429459874353,
+          "mean_eff_delay_ms": 29.833911895751953,
+          "p95_eff_delay_ms": 55.0,
+          "late_rate": 0.0
+        },
+        {
+          "mean_return": 385.86346435546875,
+          "survival_rate": 0.0546875,
+          "mean_survival_s": 2.834658203125,
+          "mean_theta_deg": 14.944138007738786,
+          "mean_margin_deg": 10.719306567380828,
+          "mean_eff_delay_ms": 29.833911895751953,
+          "p95_eff_delay_ms": 55.0,
+          "late_rate": 0.0
+        }
+      ],
+      "buffer_sweep": {
+        "30": [
+          {
+            "mean_return": 1513.69140625,
+            "survival_rate": 0.228515625,
+            "mean_survival_s": 10.125087890625,
+            "mean_theta_deg": 22.623328229320585,
+            "mean_margin_deg": 3.1404889638601285,
+            "mean_eff_delay_ms": 34.183570861816406,
+            "p95_eff_delay_ms": 55.0,
+            "late_rate": 0.2781660258769989
+          },
+          {
+            "mean_return": 1325.9453125,
+            "survival_rate": 0.1953125,
+            "mean_survival_s": 9.051708984375,
+            "mean_theta_deg": 21.600498863374714,
+            "mean_margin_deg": 4.148957430189226,
+            "mean_eff_delay_ms": 34.183570861816406,
+            "p95_eff_delay_ms": 55.0,
+            "late_rate": 0.2781660258769989
+          },
+          {
+            "mean_return": 1185.6495361328125,
+            "survival_rate": 0.1640625,
+            "mean_survival_s": 7.953701171875,
+            "mean_theta_deg": 20.57564946898181,
+            "mean_margin_deg": 5.151247563527223,
+            "mean_eff_delay_ms": 34.183570861816406,
+            "p95_eff_delay_ms": 55.0,
+            "late_rate": 0.2781660258769989
+          }
+        ],
+        "35": [
+          {
+            "mean_return": 1918.5003662109375,
+            "survival_rate": 0.4140625,
+            "mean_survival_s": 13.107236328125,
+            "mean_theta_deg": 22.60775198291837,
+            "mean_margin_deg": 3.1593994097943665,
+            "mean_eff_delay_ms": 37.79274368286133,
+            "p95_eff_delay_ms": 55.0,
+            "late_rate": 0.17751221358776093
+          },
+          {
+            "mean_return": 1413.688720703125,
+            "survival_rate": 0.27734375,
+            "mean_survival_s": 9.699091796875,
+            "mean_theta_deg": 21.611872835890075,
+            "mean_margin_deg": 4.138753981342873,
+            "mean_eff_delay_ms": 37.79274368286133,
+            "p95_eff_delay_ms": 55.0,
+            "late_rate": 0.17751221358776093
+          },
+          {
+            "mean_return": 1785.6624755859375,
+            "survival_rate": 0.3671875,
+            "mean_survival_s": 12.282333984375,
+            "mean_theta_deg": 21.77523047026927,
+            "mean_margin_deg": 3.973249106243355,
+            "mean_eff_delay_ms": 37.79274368286133,
+            "p95_eff_delay_ms": 55.0,
+            "late_rate": 0.17751221358776093
+          }
+        ],
+        "40": [
+          {
+            "mean_return": 2118.37646484375,
+            "survival_rate": 0.55859375,
+            "mean_survival_s": 14.83771484375,
+            "mean_theta_deg": 22.543730912280548,
+            "mean_margin_deg": 3.225159617349603,
+            "mean_eff_delay_ms": 41.905181884765625,
+            "p95_eff_delay_ms": 55.0,
+            "late_rate": 0.11633691936731339
+          },
+          {
+            "mean_return": 1940.047119140625,
+            "survival_rate": 0.517578125,
+            "mean_survival_s": 13.701708984375001,
+            "mean_theta_deg": 22.22812323865989,
+            "mean_margin_deg": 3.537776095000617,
+            "mean_eff_delay_ms": 41.905181884765625,
+            "p95_eff_delay_ms": 55.0,
+            "late_rate": 0.11633691936731339
+          },
+          {
+            "mean_return": 2151.477294921875,
+            "survival_rate": 0.6171875,
+            "mean_survival_s": 15.32552734375,
+            "mean_theta_deg": 21.904874290905283,
+            "mean_margin_deg": 3.852506302756339,
+            "mean_eff_delay_ms": 41.905181884765625,
+            "p95_eff_delay_ms": 55.0,
+            "late_rate": 0.11633691936731339
+          }
+        ],
+        "45": [
+          {
+            "mean_return": 2175.898193359375,
+            "survival_rate": 0.607421875,
+            "mean_survival_s": 15.347763671875,
+            "mean_theta_deg": 22.606587435664885,
+            "mean_margin_deg": 3.164147671927995,
+            "mean_eff_delay_ms": 46.3234977722168,
+            "p95_eff_delay_ms": 55.0,
+            "late_rate": 0.07785693556070328
+          },
+          {
+            "mean_return": 2030.63525390625,
+            "survival_rate": 0.587890625,
+            "mean_survival_s": 14.459970703125,
+            "mean_theta_deg": 22.220114841858052,
+            "mean_margin_deg": 3.54946404277439,
+            "mean_eff_delay_ms": 46.3234977722168,
+            "p95_eff_delay_ms": 55.0,
+            "late_rate": 0.07785693556070328
+          },
+          {
+            "mean_return": 2022.512939453125,
+            "survival_rate": 0.5546875,
+            "mean_survival_s": 14.23984375,
+            "mean_theta_deg": 21.788730339163802,
+            "mean_margin_deg": 3.9634866314852912,
+            "mean_eff_delay_ms": 46.3234977722168,
+            "p95_eff_delay_ms": 55.0,
+            "late_rate": 0.07785693556070328
+          }
+        ],
+        "50": [
+          {
+            "mean_return": 2247.85693359375,
+            "survival_rate": 0.681640625,
+            "mean_survival_s": 16.120869140625,
+            "mean_theta_deg": 22.530746722668354,
+            "mean_margin_deg": 3.2439821245982774,
+            "mean_eff_delay_ms": 50.93421173095703,
+            "p95_eff_delay_ms": 55.0,
+            "late_rate": 0.053583499044179916
+          },
+          {
+            "mean_return": 2237.195556640625,
+            "survival_rate": 0.744140625,
+            "mean_survival_s": 16.423876953125,
+            "mean_theta_deg": 22.07041587827159,
+            "mean_margin_deg": 3.7019194145777754,
+            "mean_eff_delay_ms": 50.93421173095703,
+            "p95_eff_delay_ms": 55.0,
+            "late_rate": 0.053583499044179916
+          },
+          {
+            "mean_return": 1482.045654296875,
+            "survival_rate": 0.404296875,
+            "mean_survival_s": 10.547275390625,
+            "mean_theta_deg": 21.400792669780003,
+            "mean_margin_deg": 4.347821802968732,
+            "mean_eff_delay_ms": 50.93421173095703,
+            "p95_eff_delay_ms": 55.0,
+            "late_rate": 0.053583499044179916
+          }
+        ],
+        "55": [
+          {
+            "mean_return": 2324.287109375,
+            "survival_rate": 0.810546875,
+            "mean_survival_s": 17.406455078125,
+            "mean_theta_deg": 22.112083447303252,
+            "mean_margin_deg": 3.6633647042603457,
+            "mean_eff_delay_ms": 55.66629409790039,
+            "p95_eff_delay_ms": 55.0,
+            "late_rate": 0.03762451186776161
+          },
+          {
+            "mean_return": 2298.08349609375,
+            "survival_rate": 0.80078125,
+            "mean_survival_s": 17.191025390625,
+            "mean_theta_deg": 22.00106213743928,
+            "mean_margin_deg": 3.7712932190907718,
+            "mean_eff_delay_ms": 55.66629409790039,
+            "p95_eff_delay_ms": 55.0,
+            "late_rate": 0.03762451186776161
+          },
+          {
+            "mean_return": 1593.2001953125,
+            "survival_rate": 0.46875,
+            "mean_survival_s": 11.598437500000001,
+            "mean_theta_deg": 21.49664071440279,
+            "mean_margin_deg": 4.258870541860364,
+            "mean_eff_delay_ms": 55.66629409790039,
+            "p95_eff_delay_ms": 55.0,
+            "late_rate": 0.03762451186776161
+          }
+        ],
+        "60": [
+          {
+            "mean_return": 2230.9453125,
+            "survival_rate": 0.724609375,
+            "mean_survival_s": 16.613720703125,
+            "mean_theta_deg": 22.129341627788584,
+            "mean_margin_deg": 3.646129148776642,
+            "mean_eff_delay_ms": 60.47817611694336,
+            "p95_eff_delay_ms": 60.0,
+            "late_rate": 0.02691650576889515
+          },
+          {
+            "mean_return": 2253.22900390625,
+            "survival_rate": 0.86328125,
+            "mean_survival_s": 17.69251953125,
+            "mean_theta_deg": 21.400024273498374,
+            "mean_margin_deg": 4.371007306993163,
+            "mean_eff_delay_ms": 60.47817611694336,
+            "p95_eff_delay_ms": 60.0,
+            "late_rate": 0.02691650576889515
+          },
+          {
+            "mean_return": 1760.2947998046875,
+            "survival_rate": 0.544921875,
+            "mean_survival_s": 13.03423828125,
+            "mean_theta_deg": 21.808957944390794,
+            "mean_margin_deg": 3.958133470723294,
+            "mean_eff_delay_ms": 60.47817611694336,
+            "p95_eff_delay_ms": 60.0,
+            "late_rate": 0.02691650576889515
+          }
+        ],
+        "70": [
+          {
+            "mean_return": 1720.1221923828125,
+            "survival_rate": 0.37890625,
+            "mean_survival_s": 13.098037109375,
+            "mean_theta_deg": 21.819484973449075,
+            "mean_margin_deg": 3.955858590842856,
+            "mean_eff_delay_ms": 70.2450180053711,
+            "p95_eff_delay_ms": 70.0,
+            "late_rate": 0.014588379301130772
+          },
+          {
+            "mean_return": 2219.287841796875,
+            "survival_rate": 0.908203125,
+            "mean_survival_s": 18.500615234375,
+            "mean_theta_deg": 21.020760944360493,
+            "mean_margin_deg": 4.755978966729884,
+            "mean_eff_delay_ms": 70.2450180053711,
+            "p95_eff_delay_ms": 70.0,
+            "late_rate": 0.014588379301130772
+          },
+          {
+            "mean_return": 2244.650146484375,
+            "survival_rate": 0.83203125,
+            "mean_survival_s": 17.81443359375,
+            "mean_theta_deg": 21.47043157101016,
+            "mean_margin_deg": 4.304942729133038,
+            "mean_eff_delay_ms": 70.2450180053711,
+            "p95_eff_delay_ms": 70.0,
+            "late_rate": 0.014588379301130772
+          }
+        ],
+        "80": [
+          {
+            "mean_return": 1422.5618896484375,
+            "survival_rate": 0.263671875,
+            "mean_survival_s": 11.5320703125,
+            "mean_theta_deg": 20.77281824729986,
+            "mean_margin_deg": 4.99280937289773,
+            "mean_eff_delay_ms": 80.11714935302734,
+            "p95_eff_delay_ms": 80.0,
+            "late_rate": 0.00831005908548832
+          },
+          {
+            "mean_return": 1327.9559326171875,
+            "survival_rate": 0.501953125,
+            "mean_survival_s": 11.293154296875,
+            "mean_theta_deg": 19.803025300259137,
+            "mean_margin_deg": 5.94526729982496,
+            "mean_eff_delay_ms": 80.11714935302734,
+            "p95_eff_delay_ms": 80.0,
+            "late_rate": 0.00831005908548832
+          },
+          {
+            "mean_return": 1571.9375,
+            "survival_rate": 0.349609375,
+            "mean_survival_s": 12.64412109375,
+            "mean_theta_deg": 21.11975941373795,
+            "mean_margin_deg": 4.650811555871436,
+            "mean_eff_delay_ms": 80.11714935302734,
+            "p95_eff_delay_ms": 80.0,
+            "late_rate": 0.00831005908548832
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,1339 @@
+{
+  "seeds": [
+    42,
+    123,
+    777
+  ],
+  "part1_packet_vs_obs_age": {
+    "sinusoidal": {
+      "unbuffered": {
+        "pkt_queue_stats": {
+          "mean_age_ms": 29.99813461303711,
+          "p95_age_ms": 45.0,
+          "max_age_ms": 45.0,
+          "late_age_rate": 0.0,
+          "pkt_late_rate": 0.0,
+          "hold_rate": 0.030010582879185677,
+          "overflow_rate": 0.0
+        },
+        "static_obs_age": {
+          "return_mean": 1335.2099609375,
+          "return_std": 281.5344335892827,
+          "survival_mean": 0.0,
+          "survival_std": 0.0,
+          "per_seed": [
+            {
+              "mean_return": 1533.404296875,
+              "survival_rate": 0.0,
+              "mean_survival_s": 10.222275390625
+            },
+            {
+              "mean_return": 1459.27392578125,
+              "survival_rate": 0.0,
+              "mean_survival_s": 9.94482421875
+            },
+            {
+              "mean_return": 1012.95166015625,
+              "survival_rate": 0.0,
+              "mean_survival_s": 6.813154296875
+            }
+          ]
+        },
+        "static_pkt_queue": {
+          "return_mean": 1372.1703694661458,
+          "return_std": 247.94375273436117,
+          "survival_mean": 0.0,
+          "survival_std": 0.0,
+          "per_seed": [
+            {
+              "mean_return": 1563.83984375,
+              "survival_rate": 0.0,
+              "mean_survival_s": 10.42248046875
+            },
+            {
+              "mean_return": 1460.5181884765625,
+              "survival_rate": 0.0,
+              "mean_survival_s": 9.95498046875
+            },
+            {
+              "mean_return": 1092.153076171875,
+              "survival_rate": 0.0,
+              "mean_survival_s": 7.3368554687500005
+            }
+          ]
+        }
+      },
+      "buf40": {
+        "pkt_queue_stats": {
+          "mean_age_ms": 40.931182861328125,
+          "p95_age_ms": 45.0,
+          "max_age_ms": 45.0,
+          "late_age_rate": 0.18623635172843933,
+          "pkt_late_rate": 0.18624764680862427,
+          "hold_rate": 0.0049989004619419575,
+          "overflow_rate": 0.0
+        },
+        "static_obs_age": {
+          "return_mean": 2702.03466796875,
+          "return_std": 146.88514037900163,
+          "survival_mean": 0.0,
+          "survival_std": 0.0,
+          "per_seed": [
+            {
+              "mean_return": 2818.6474609375,
+              "survival_rate": 0.0,
+              "mean_survival_s": 19.6863671875
+            },
+            {
+              "mean_return": 2537.068359375,
+              "survival_rate": 0.0,
+              "mean_survival_s": 17.887216796875002
+            },
+            {
+              "mean_return": 2750.38818359375,
+              "survival_rate": 0.0,
+              "mean_survival_s": 19.5134765625
+            }
+          ]
+        },
+        "static_pkt_queue": {
+          "return_mean": 2699.439453125,
+          "return_std": 167.79403821311084,
+          "survival_mean": 0.0,
+          "survival_std": 0.0,
+          "per_seed": [
+            {
+              "mean_return": 2820.69482421875,
+              "survival_rate": 0.0,
+              "mean_survival_s": 19.700791015625
+            },
+            {
+              "mean_return": 2507.93896484375,
+              "survival_rate": 0.0,
+              "mean_survival_s": 17.6841015625
+            },
+            {
+              "mean_return": 2769.6845703125,
+              "survival_rate": 0.0,
+              "mean_survival_s": 19.6483203125
+            }
+          ]
+        }
+      },
+      "buf45": {
+        "pkt_queue_stats": {
+          "mean_age_ms": 45.0,
+          "p95_age_ms": 45.0,
+          "max_age_ms": 45.0,
+          "late_age_rate": 0.0,
+          "pkt_late_rate": 0.0,
+          "hold_rate": 0.0,
+          "overflow_rate": 0.0
+        },
+        "static_obs_age": {
+          "return_mean": 2683.693359375,
+          "return_std": 84.6649246122646,
+          "survival_mean": 0.0,
+          "survival_std": 0.0,
+          "per_seed": [
+            {
+              "mean_return": 2777.92724609375,
+              "survival_rate": 0.0,
+              "mean_survival_s": 19.562373046875
+            },
+            {
+              "mean_return": 2614.03466796875,
+              "survival_rate": 0.0,
+              "mean_survival_s": 18.59626953125
+            },
+            {
+              "mean_return": 2659.1181640625,
+              "survival_rate": 0.0,
+              "mean_survival_s": 18.663339843750002
+            }
+          ]
+        },
+        "static_pkt_queue": {
+          "return_mean": 2683.693359375,
+          "return_std": 84.6649246122646,
+          "survival_mean": 0.0,
+          "survival_std": 0.0,
+          "per_seed": [
+            {
+              "mean_return": 2777.92724609375,
+              "survival_rate": 0.0,
+              "mean_survival_s": 19.562373046875
+            },
+            {
+              "mean_return": 2614.03466796875,
+              "survival_rate": 0.0,
+              "mean_survival_s": 18.59626953125
+            },
+            {
+              "mean_return": 2659.1181640625,
+              "survival_rate": 0.0,
+              "mean_survival_s": 18.663339843750002
+            }
+          ]
+        }
+      },
+      "buf60": {
+        "pkt_queue_stats": {
+          "mean_age_ms": 60.0,
+          "p95_age_ms": 60.0,
+          "max_age_ms": 60.0,
+          "late_age_rate": 0.0,
+          "pkt_late_rate": 0.0,
+          "hold_rate": 0.0,
+          "overflow_rate": 0.0
+        },
+        "static_obs_age": {
+          "return_mean": 2264.7738037109375,
+          "return_std": 267.68697497597265,
+          "survival_mean": 0.0,
+          "survival_std": 0.0,
+          "per_seed": [
+            {
+              "mean_return": 2443.448486328125,
+              "survival_rate": 0.0,
+              "mean_survival_s": 18.18263671875
+            },
+            {
+              "mean_return": 2393.869140625,
+              "survival_rate": 0.0,
+              "mean_survival_s": 18.7919921875
+            },
+            {
+              "mean_return": 1957.0037841796875,
+              "survival_rate": 0.0,
+              "mean_survival_s": 14.48001953125
+            }
+          ]
+        },
+        "static_pkt_queue": {
+          "return_mean": 2264.7738037109375,
+          "return_std": 267.68697497597265,
+          "survival_mean": 0.0,
+          "survival_std": 0.0,
+          "per_seed": [
+            {
+              "mean_return": 2443.448486328125,
+              "survival_rate": 0.0,
+              "mean_survival_s": 18.18263671875
+            },
+            {
+              "mean_return": 2393.869140625,
+              "survival_rate": 0.0,
+              "mean_survival_s": 18.7919921875
+            },
+            {
+              "mean_return": 1957.0037841796875,
+              "survival_rate": 0.0,
+              "mean_survival_s": 14.48001953125
+            }
+          ]
+        }
+      }
+    },
+    "ar1": {
+      "unbuffered": {
+        "pkt_queue_stats": {
+          "mean_age_ms": 29.88416290283203,
+          "p95_age_ms": 45.0,
+          "max_age_ms": 50.0,
+          "late_age_rate": 0.0,
+          "pkt_late_rate": 0.0,
+          "hold_rate": 0.21299567818641663,
+          "overflow_rate": 0.0
+        },
+        "static_obs_age": {
+          "return_mean": 1708.6971028645833,
+          "return_std": 248.81265001669576,
+          "survival_mean": 0.0,
+          "survival_std": 0.0,
+          "per_seed": [
+            {
+              "mean_return": 1882.3843994140625,
+              "survival_rate": 0.0,
+              "mean_survival_s": 12.543750000000001
+            },
+            {
+              "mean_return": 1820.051025390625,
+              "survival_rate": 0.0,
+              "mean_survival_s": 12.37353515625
+            },
+            {
+              "mean_return": 1423.6558837890625,
+              "survival_rate": 0.0,
+              "mean_survival_s": 9.512119140625
+            }
+          ]
+        },
+        "static_pkt_queue": {
+          "return_mean": 1720.1192220052083,
+          "return_std": 256.2077970603191,
+          "survival_mean": 0.0,
+          "survival_std": 0.0,
+          "per_seed": [
+            {
+              "mean_return": 1910.27734375,
+              "survival_rate": 0.0,
+              "mean_survival_s": 12.738115234375
+            },
+            {
+              "mean_return": 1821.311279296875,
+              "survival_rate": 0.0,
+              "mean_survival_s": 12.385615234375
+            },
+            {
+              "mean_return": 1428.76904296875,
+              "survival_rate": 0.0,
+              "mean_survival_s": 9.554482421875
+            }
+          ]
+        }
+      },
+      "buf40": {
+        "pkt_queue_stats": {
+          "mean_age_ms": 40.70681381225586,
+          "p95_age_ms": 45.0,
+          "max_age_ms": 50.0,
+          "late_age_rate": 0.10332178324460983,
+          "pkt_late_rate": 0.10328694432973862,
+          "hold_rate": 0.02952512539923191,
+          "overflow_rate": 0.0
+        },
+        "static_obs_age": {
+          "return_mean": 2670.9796549479165,
+          "return_std": 117.17128757135066,
+          "survival_mean": 0.0,
+          "survival_std": 0.0,
+          "per_seed": [
+            {
+              "mean_return": 2762.369384765625,
+              "survival_rate": 0.0,
+              "mean_survival_s": 19.29267578125
+            },
+            {
+              "mean_return": 2538.88427734375,
+              "survival_rate": 0.0,
+              "mean_survival_s": 17.9055859375
+            },
+            {
+              "mean_return": 2711.685302734375,
+              "survival_rate": 0.0,
+              "mean_survival_s": 19.241982421875
+            }
+          ]
+        },
+        "static_pkt_queue": {
+          "return_mean": 2674.0189615885415,
+          "return_std": 121.76559057332723,
+          "survival_mean": 0.0,
+          "survival_std": 0.0,
+          "per_seed": [
+            {
+              "mean_return": 2779.371337890625,
+              "survival_rate": 0.0,
+              "mean_survival_s": 19.412294921875
+            },
+            {
+              "mean_return": 2540.70458984375,
+              "survival_rate": 0.0,
+              "mean_survival_s": 17.927099609375002
+            },
+            {
+              "mean_return": 2701.98095703125,
+              "survival_rate": 0.0,
+              "mean_survival_s": 19.1758203125
+            }
+          ]
+        }
+      },
+      "buf45": {
+        "pkt_queue_stats": {
+          "mean_age_ms": 45.19288635253906,
+          "p95_age_ms": 45.0,
+          "max_age_ms": 50.0,
+          "late_age_rate": 0.03857765346765518,
+          "pkt_late_rate": 0.038567837327718735,
+          "hold_rate": 0.00943773239850998,
+          "overflow_rate": 0.0
+        },
+        "static_obs_age": {
+          "return_mean": 2659.957763671875,
+          "return_std": 83.93758238485161,
+          "survival_mean": 0.0,
+          "survival_std": 0.0,
+          "per_seed": [
+            {
+              "mean_return": 2751.188720703125,
+              "survival_rate": 0.0,
+              "mean_survival_s": 19.372998046875
+            },
+            {
+              "mean_return": 2586.00146484375,
+              "survival_rate": 0.0,
+              "mean_survival_s": 18.39650390625
+            },
+            {
+              "mean_return": 2642.68310546875,
+              "survival_rate": 0.0,
+              "mean_survival_s": 18.54740234375
+            }
+          ]
+        },
+        "static_pkt_queue": {
+          "return_mean": 2655.351318359375,
+          "return_std": 81.17222781320362,
+          "survival_mean": 0.0,
+          "survival_std": 0.0,
+          "per_seed": [
+            {
+              "mean_return": 2743.88427734375,
+              "survival_rate": 0.0,
+              "mean_survival_s": 19.32271484375
+            },
+            {
+              "mean_return": 2584.43212890625,
+              "survival_rate": 0.0,
+              "mean_survival_s": 18.387197265625
+            },
+            {
+              "mean_return": 2637.737548828125,
+              "survival_rate": 0.0,
+              "mean_survival_s": 18.513017578125
+            }
+          ]
+        }
+      },
+      "buf60": {
+        "pkt_queue_stats": {
+          "mean_age_ms": 60.0,
+          "p95_age_ms": 60.0,
+          "max_age_ms": 60.0,
+          "late_age_rate": 0.0,
+          "pkt_late_rate": 0.0,
+          "hold_rate": 0.0,
+          "overflow_rate": 0.0
+        },
+        "static_obs_age": {
+          "return_mean": 2264.7738037109375,
+          "return_std": 267.68697497597265,
+          "survival_mean": 0.0,
+          "survival_std": 0.0,
+          "per_seed": [
+            {
+              "mean_return": 2443.448486328125,
+              "survival_rate": 0.0,
+              "mean_survival_s": 18.18263671875
+            },
+            {
+              "mean_return": 2393.869140625,
+              "survival_rate": 0.0,
+              "mean_survival_s": 18.7919921875
+            },
+            {
+              "mean_return": 1957.0037841796875,
+              "survival_rate": 0.0,
+              "mean_survival_s": 14.48001953125
+            }
+          ]
+        },
+        "static_pkt_queue": {
+          "return_mean": 2264.7738037109375,
+          "return_std": 267.68697497597265,
+          "survival_mean": 0.0,
+          "survival_std": 0.0,
+          "per_seed": [
+            {
+              "mean_return": 2443.448486328125,
+              "survival_rate": 0.0,
+              "mean_survival_s": 18.18263671875
+            },
+            {
+              "mean_return": 2393.869140625,
+              "survival_rate": 0.0,
+              "mean_survival_s": 18.7919921875
+            },
+            {
+              "mean_return": 1957.0037841796875,
+              "survival_rate": 0.0,
+              "mean_survival_s": 14.48001953125
+            }
+          ]
+        }
+      }
+    },
+    "lognormal": {
+      "unbuffered": {
+        "pkt_queue_stats": {
+          "mean_age_ms": 29.217506408691406,
+          "p95_age_ms": 50.0,
+          "max_age_ms": 100.0,
+          "late_age_rate": 0.0,
+          "pkt_late_rate": 0.0,
+          "hold_rate": 0.2492048144340515,
+          "overflow_rate": 0.0
+        },
+        "static_obs_age": {
+          "return_mean": 1366.3393147786458,
+          "return_std": 180.58628008974523,
+          "survival_mean": 0.0,
+          "survival_std": 0.0,
+          "per_seed": [
+            {
+              "mean_return": 1548.7117919921875,
+              "survival_rate": 0.0,
+              "mean_survival_s": 10.35650390625
+            },
+            {
+              "mean_return": 1362.7122802734375,
+              "survival_rate": 0.0,
+              "mean_survival_s": 9.30015625
+            },
+            {
+              "mean_return": 1187.5938720703125,
+              "survival_rate": 0.0,
+              "mean_survival_s": 7.972177734375
+            }
+          ]
+        },
+        "static_pkt_queue": {
+          "return_mean": 1515.7665608723958,
+          "return_std": 183.0391245320215,
+          "survival_mean": 0.0,
+          "survival_std": 0.0,
+          "per_seed": [
+            {
+              "mean_return": 1679.3546142578125,
+              "survival_rate": 0.0,
+              "mean_survival_s": 11.231572265625001
+            },
+            {
+              "mean_return": 1549.871337890625,
+              "survival_rate": 0.0,
+              "mean_survival_s": 10.566328125
+            },
+            {
+              "mean_return": 1318.07373046875,
+              "survival_rate": 0.0,
+              "mean_survival_s": 8.833603515625
+            }
+          ]
+        }
+      },
+      "buf40": {
+        "pkt_queue_stats": {
+          "mean_age_ms": 41.49653625488281,
+          "p95_age_ms": 50.0,
+          "max_age_ms": 100.0,
+          "late_age_rate": 0.11627472937107086,
+          "pkt_late_rate": 0.11624577641487122,
+          "hold_rate": 0.07212818413972855,
+          "overflow_rate": 0.0
+        },
+        "static_obs_age": {
+          "return_mean": 2069.9669596354165,
+          "return_std": 113.72462333905224,
+          "survival_mean": 0.0,
+          "survival_std": 0.0,
+          "per_seed": [
+            {
+              "mean_return": 2118.37646484375,
+              "survival_rate": 0.0,
+              "mean_survival_s": 14.83771484375
+            },
+            {
+              "mean_return": 1940.047119140625,
+              "survival_rate": 0.0,
+              "mean_survival_s": 13.701708984375001
+            },
+            {
+              "mean_return": 2151.477294921875,
+              "survival_rate": 0.0,
+              "mean_survival_s": 15.32552734375
+            }
+          ]
+        },
+        "static_pkt_queue": {
+          "return_mean": 2249.487060546875,
+          "return_std": 149.09420712972013,
+          "survival_mean": 0.0,
+          "survival_std": 0.0,
+          "per_seed": [
+            {
+              "mean_return": 2332.494873046875,
+              "survival_rate": 0.0,
+              "mean_survival_s": 16.31669921875
+            },
+            {
+              "mean_return": 2077.364013671875,
+              "survival_rate": 0.0,
+              "mean_survival_s": 14.664697265625
+            },
+            {
+              "mean_return": 2338.602294921875,
+              "survival_rate": 0.0,
+              "mean_survival_s": 16.635927734375
+            }
+          ]
+        }
+      },
+      "buf45": {
+        "pkt_queue_stats": {
+          "mean_age_ms": 45.99398422241211,
+          "p95_age_ms": 50.0,
+          "max_age_ms": 100.0,
+          "late_age_rate": 0.07781632989645004,
+          "pkt_late_rate": 0.07779375463724136,
+          "hold_rate": 0.05123431235551834,
+          "overflow_rate": 0.0
+        },
+        "static_obs_age": {
+          "return_mean": 2076.3487955729165,
+          "return_std": 86.30790779386179,
+          "survival_mean": 0.0,
+          "survival_std": 0.0,
+          "per_seed": [
+            {
+              "mean_return": 2175.898193359375,
+              "survival_rate": 0.0,
+              "mean_survival_s": 15.347763671875
+            },
+            {
+              "mean_return": 2030.63525390625,
+              "survival_rate": 0.0,
+              "mean_survival_s": 14.459970703125
+            },
+            {
+              "mean_return": 2022.512939453125,
+              "survival_rate": 0.0,
+              "mean_survival_s": 14.23984375
+            }
+          ]
+        },
+        "static_pkt_queue": {
+          "return_mean": 2257.7285970052085,
+          "return_std": 91.11036996533123,
+          "survival_mean": 0.0,
+          "survival_std": 0.0,
+          "per_seed": [
+            {
+              "mean_return": 2362.331298828125,
+              "survival_rate": 0.0,
+              "mean_survival_s": 16.648876953125
+            },
+            {
+              "mean_return": 2215.1640625,
+              "survival_rate": 0.0,
+              "mean_survival_s": 15.76619140625
+            },
+            {
+              "mean_return": 2195.6904296875,
+              "survival_rate": 0.0,
+              "mean_survival_s": 15.446904296875001
+            }
+          ]
+        }
+      },
+      "buf60": {
+        "pkt_queue_stats": {
+          "mean_age_ms": 60.32841110229492,
+          "p95_age_ms": 60.0,
+          "max_age_ms": 100.0,
+          "late_age_rate": 0.026897180825471878,
+          "pkt_late_rate": 0.02688589319586754,
+          "hold_rate": 0.019565610215067863,
+          "overflow_rate": 0.0
+        },
+        "static_obs_age": {
+          "return_mean": 2081.489705403646,
+          "return_std": 278.38600227510557,
+          "survival_mean": 0.0,
+          "survival_std": 0.0,
+          "per_seed": [
+            {
+              "mean_return": 2230.9453125,
+              "survival_rate": 0.0,
+              "mean_survival_s": 16.613720703125
+            },
+            {
+              "mean_return": 2253.22900390625,
+              "survival_rate": 0.0,
+              "mean_survival_s": 17.69251953125
+            },
+            {
+              "mean_return": 1760.2947998046875,
+              "survival_rate": 0.0,
+              "mean_survival_s": 13.03423828125
+            }
+          ]
+        },
+        "static_pkt_queue": {
+          "return_mean": 2146.99951171875,
+          "return_std": 281.1590288734462,
+          "survival_mean": 0.0,
+          "survival_std": 0.0,
+          "per_seed": [
+            {
+              "mean_return": 2315.61279296875,
+              "survival_rate": 0.0,
+              "mean_survival_s": 17.240146484375
+            },
+            {
+              "mean_return": 2302.95849609375,
+              "survival_rate": 0.0,
+              "mean_survival_s": 18.086875
+            },
+            {
+              "mean_return": 1822.42724609375,
+              "survival_rate": 0.0,
+              "mean_survival_s": 13.494023437500001
+            }
+          ]
+        }
+      }
+    }
+  },
+  "part2_2x2_factorial": {
+    "sinusoidal": {
+      "unbuffered": {
+        "static_pkt_queue": {
+          "return_mean": 1372.1703694661458,
+          "return_std": 247.94375273436117,
+          "survival_mean": 0.0,
+          "survival_std": 0.0,
+          "per_seed": [
+            {
+              "mean_return": 1563.83984375,
+              "survival_rate": 0.0,
+              "mean_survival_s": 10.42248046875
+            },
+            {
+              "mean_return": 1460.5181884765625,
+              "survival_rate": 0.0,
+              "mean_survival_s": 9.95498046875
+            },
+            {
+              "mean_return": 1092.153076171875,
+              "survival_rate": 0.0,
+              "mean_survival_s": 7.3368554687500005
+            }
+          ]
+        },
+        "dr_pkt_queue": {
+          "return_mean": 1254.4954020182292,
+          "return_std": 1128.787915790252,
+          "survival_mean": 0.0,
+          "survival_std": 0.0,
+          "per_seed": [
+            {
+              "mean_return": 743.7338256835938,
+              "survival_rate": 0.0,
+              "mean_survival_s": 5.102958984375
+            },
+            {
+              "mean_return": 2548.38671875,
+              "survival_rate": 0.0,
+              "mean_survival_s": 17.26720703125
+            },
+            {
+              "mean_return": 471.36566162109375,
+              "survival_rate": 0.0,
+              "mean_survival_s": 3.374677734375
+            }
+          ]
+        }
+      },
+      "buf40": {
+        "static_pkt_queue": {
+          "return_mean": 2699.439453125,
+          "return_std": 167.79403821311084,
+          "survival_mean": 0.0,
+          "survival_std": 0.0,
+          "per_seed": [
+            {
+              "mean_return": 2820.69482421875,
+              "survival_rate": 0.0,
+              "mean_survival_s": 19.700791015625
+            },
+            {
+              "mean_return": 2507.93896484375,
+              "survival_rate": 0.0,
+              "mean_survival_s": 17.6841015625
+            },
+            {
+              "mean_return": 2769.6845703125,
+              "survival_rate": 0.0,
+              "mean_survival_s": 19.6483203125
+            }
+          ]
+        },
+        "dr_pkt_queue": {
+          "return_mean": 1260.6791178385417,
+          "return_std": 511.4959896053475,
+          "survival_mean": 0.0,
+          "survival_std": 0.0,
+          "per_seed": [
+            {
+              "mean_return": 1182.430419921875,
+              "survival_rate": 0.0,
+              "mean_survival_s": 20.0
+            },
+            {
+              "mean_return": 792.8162841796875,
+              "survival_rate": 0.0,
+              "mean_survival_s": 20.0
+            },
+            {
+              "mean_return": 1806.7906494140625,
+              "survival_rate": 0.0,
+              "mean_survival_s": 19.729775390625
+            }
+          ]
+        }
+      },
+      "buf45": {
+        "static_pkt_queue": {
+          "return_mean": 2683.693359375,
+          "return_std": 84.6649246122646,
+          "survival_mean": 0.0,
+          "survival_std": 0.0,
+          "per_seed": [
+            {
+              "mean_return": 2777.92724609375,
+              "survival_rate": 0.0,
+              "mean_survival_s": 19.562373046875
+            },
+            {
+              "mean_return": 2614.03466796875,
+              "survival_rate": 0.0,
+              "mean_survival_s": 18.59626953125
+            },
+            {
+              "mean_return": 2659.1181640625,
+              "survival_rate": 0.0,
+              "mean_survival_s": 18.663339843750002
+            }
+          ]
+        },
+        "dr_pkt_queue": {
+          "return_mean": 1179.1877746582031,
+          "return_std": 694.0316548392957,
+          "survival_mean": 0.0,
+          "survival_std": 0.0,
+          "per_seed": [
+            {
+              "mean_return": 1308.614013671875,
+              "survival_rate": 0.0,
+              "mean_survival_s": 20.0
+            },
+            {
+              "mean_return": 429.5538024902344,
+              "survival_rate": 0.0,
+              "mean_survival_s": 20.0
+            },
+            {
+              "mean_return": 1799.3955078125,
+              "survival_rate": 0.0,
+              "mean_survival_s": 19.9228515625
+            }
+          ]
+        }
+      },
+      "buf60": {
+        "static_pkt_queue": {
+          "return_mean": 2264.7738037109375,
+          "return_std": 267.68697497597265,
+          "survival_mean": 0.0,
+          "survival_std": 0.0,
+          "per_seed": [
+            {
+              "mean_return": 2443.448486328125,
+              "survival_rate": 0.0,
+              "mean_survival_s": 18.18263671875
+            },
+            {
+              "mean_return": 2393.869140625,
+              "survival_rate": 0.0,
+              "mean_survival_s": 18.7919921875
+            },
+            {
+              "mean_return": 1957.0037841796875,
+              "survival_rate": 0.0,
+              "mean_survival_s": 14.48001953125
+            }
+          ]
+        },
+        "dr_pkt_queue": {
+          "return_mean": 501.7469075520833,
+          "return_std": 174.55954907548895,
+          "survival_mean": 0.0,
+          "survival_std": 0.0,
+          "per_seed": [
+            {
+              "mean_return": 587.3958740234375,
+              "survival_rate": 0.0,
+              "mean_survival_s": 20.0
+            },
+            {
+              "mean_return": 300.9058837890625,
+              "survival_rate": 0.0,
+              "mean_survival_s": 20.0
+            },
+            {
+              "mean_return": 616.93896484375,
+              "survival_rate": 0.0,
+              "mean_survival_s": 20.0
+            }
+          ]
+        }
+      }
+    },
+    "ar1": {
+      "unbuffered": {
+        "static_pkt_queue": {
+          "return_mean": 1720.1192220052083,
+          "return_std": 256.2077970603191,
+          "survival_mean": 0.0,
+          "survival_std": 0.0,
+          "per_seed": [
+            {
+              "mean_return": 1910.27734375,
+              "survival_rate": 0.0,
+              "mean_survival_s": 12.738115234375
+            },
+            {
+              "mean_return": 1821.311279296875,
+              "survival_rate": 0.0,
+              "mean_survival_s": 12.385615234375
+            },
+            {
+              "mean_return": 1428.76904296875,
+              "survival_rate": 0.0,
+              "mean_survival_s": 9.554482421875
+            }
+          ]
+        },
+        "dr_pkt_queue": {
+          "return_mean": 1288.520039876302,
+          "return_std": 1188.197246321967,
+          "survival_mean": 0.0,
+          "survival_std": 0.0,
+          "per_seed": [
+            {
+              "mean_return": 917.2682495117188,
+              "survival_rate": 0.0,
+              "mean_survival_s": 6.22716796875
+            },
+            {
+              "mean_return": 2618.017333984375,
+              "survival_rate": 0.0,
+              "mean_survival_s": 17.75216796875
+            },
+            {
+              "mean_return": 330.2745361328125,
+              "survival_rate": 0.0,
+              "mean_survival_s": 2.484599609375
+            }
+          ]
+        }
+      },
+      "buf40": {
+        "static_pkt_queue": {
+          "return_mean": 2674.0189615885415,
+          "return_std": 121.76559057332723,
+          "survival_mean": 0.0,
+          "survival_std": 0.0,
+          "per_seed": [
+            {
+              "mean_return": 2779.371337890625,
+              "survival_rate": 0.0,
+              "mean_survival_s": 19.412294921875
+            },
+            {
+              "mean_return": 2540.70458984375,
+              "survival_rate": 0.0,
+              "mean_survival_s": 17.927099609375002
+            },
+            {
+              "mean_return": 2701.98095703125,
+              "survival_rate": 0.0,
+              "mean_survival_s": 19.1758203125
+            }
+          ]
+        },
+        "dr_pkt_queue": {
+          "return_mean": 1261.9576822916667,
+          "return_std": 513.4325621461558,
+          "survival_mean": 0.0,
+          "survival_std": 0.0,
+          "per_seed": [
+            {
+              "mean_return": 1182.572021484375,
+              "survival_rate": 0.0,
+              "mean_survival_s": 20.0
+            },
+            {
+              "mean_return": 792.8416748046875,
+              "survival_rate": 0.0,
+              "mean_survival_s": 20.0
+            },
+            {
+              "mean_return": 1810.4593505859375,
+              "survival_rate": 0.0,
+              "mean_survival_s": 19.768388671875
+            }
+          ]
+        }
+      },
+      "buf45": {
+        "static_pkt_queue": {
+          "return_mean": 2655.351318359375,
+          "return_std": 81.17222781320362,
+          "survival_mean": 0.0,
+          "survival_std": 0.0,
+          "per_seed": [
+            {
+              "mean_return": 2743.88427734375,
+              "survival_rate": 0.0,
+              "mean_survival_s": 19.32271484375
+            },
+            {
+              "mean_return": 2584.43212890625,
+              "survival_rate": 0.0,
+              "mean_survival_s": 18.387197265625
+            },
+            {
+              "mean_return": 2637.737548828125,
+              "survival_rate": 0.0,
+              "mean_survival_s": 18.513017578125
+            }
+          ]
+        },
+        "dr_pkt_queue": {
+          "return_mean": 1180.3774922688801,
+          "return_std": 694.4534839614423,
+          "survival_mean": 0.0,
+          "survival_std": 0.0,
+          "per_seed": [
+            {
+              "mean_return": 1312.0904541015625,
+              "survival_rate": 0.0,
+              "mean_survival_s": 20.0
+            },
+            {
+              "mean_return": 429.4995422363281,
+              "survival_rate": 0.0,
+              "mean_survival_s": 20.0
+            },
+            {
+              "mean_return": 1799.54248046875,
+              "survival_rate": 0.0,
+              "mean_survival_s": 19.9228515625
+            }
+          ]
+        }
+      },
+      "buf60": {
+        "static_pkt_queue": {
+          "return_mean": 2264.7738037109375,
+          "return_std": 267.68697497597265,
+          "survival_mean": 0.0,
+          "survival_std": 0.0,
+          "per_seed": [
+            {
+              "mean_return": 2443.448486328125,
+              "survival_rate": 0.0,
+              "mean_survival_s": 18.18263671875
+            },
+            {
+              "mean_return": 2393.869140625,
+              "survival_rate": 0.0,
+              "mean_survival_s": 18.7919921875
+            },
+            {
+              "mean_return": 1957.0037841796875,
+              "survival_rate": 0.0,
+              "mean_survival_s": 14.48001953125
+            }
+          ]
+        },
+        "dr_pkt_queue": {
+          "return_mean": 501.7469075520833,
+          "return_std": 174.55954907548895,
+          "survival_mean": 0.0,
+          "survival_std": 0.0,
+          "per_seed": [
+            {
+              "mean_return": 587.3958740234375,
+              "survival_rate": 0.0,
+              "mean_survival_s": 20.0
+            },
+            {
+              "mean_return": 300.9058837890625,
+              "survival_rate": 0.0,
+              "mean_survival_s": 20.0
+            },
+            {
+              "mean_return": 616.93896484375,
+              "survival_rate": 0.0,
+              "mean_survival_s": 20.0
+            }
+          ]
+        }
+      }
+    },
+    "lognormal": {
+      "unbuffered": {
+        "static_pkt_queue": {
+          "return_mean": 1515.7665608723958,
+          "return_std": 183.0391245320215,
+          "survival_mean": 0.0,
+          "survival_std": 0.0,
+          "per_seed": [
+            {
+              "mean_return": 1679.3546142578125,
+              "survival_rate": 0.0,
+              "mean_survival_s": 11.231572265625001
+            },
+            {
+              "mean_return": 1549.871337890625,
+              "survival_rate": 0.0,
+              "mean_survival_s": 10.566328125
+            },
+            {
+              "mean_return": 1318.07373046875,
+              "survival_rate": 0.0,
+              "mean_survival_s": 8.833603515625
+            }
+          ]
+        },
+        "dr_pkt_queue": {
+          "return_mean": 1197.7213846842449,
+          "return_std": 879.081939591595,
+          "survival_mean": 0.0,
+          "survival_std": 0.0,
+          "per_seed": [
+            {
+              "mean_return": 947.0275268554688,
+              "survival_rate": 0.0,
+              "mean_survival_s": 6.4205859375
+            },
+            {
+              "mean_return": 2174.9189453125,
+              "survival_rate": 0.0,
+              "mean_survival_s": 14.773173828125
+            },
+            {
+              "mean_return": 471.2176818847656,
+              "survival_rate": 0.0,
+              "mean_survival_s": 3.395615234375
+            }
+          ]
+        }
+      },
+      "buf40": {
+        "static_pkt_queue": {
+          "return_mean": 2249.487060546875,
+          "return_std": 149.09420712972013,
+          "survival_mean": 0.0,
+          "survival_std": 0.0,
+          "per_seed": [
+            {
+              "mean_return": 2332.494873046875,
+              "survival_rate": 0.0,
+              "mean_survival_s": 16.31669921875
+            },
+            {
+              "mean_return": 2077.364013671875,
+              "survival_rate": 0.0,
+              "mean_survival_s": 14.664697265625
+            },
+            {
+              "mean_return": 2338.602294921875,
+              "survival_rate": 0.0,
+              "mean_survival_s": 16.635927734375
+            }
+          ]
+        },
+        "dr_pkt_queue": {
+          "return_mean": 1232.4110514322917,
+          "return_std": 470.6034599503132,
+          "survival_mean": 0.0,
+          "survival_std": 0.0,
+          "per_seed": [
+            {
+              "mean_return": 1175.685546875,
+              "survival_rate": 0.0,
+              "mean_survival_s": 19.9037890625
+            },
+            {
+              "mean_return": 792.741455078125,
+              "survival_rate": 0.0,
+              "mean_survival_s": 20.0
+            },
+            {
+              "mean_return": 1728.80615234375,
+              "survival_rate": 0.0,
+              "mean_survival_s": 18.89931640625
+            }
+          ]
+        }
+      },
+      "buf45": {
+        "static_pkt_queue": {
+          "return_mean": 2257.7285970052085,
+          "return_std": 91.11036996533123,
+          "survival_mean": 0.0,
+          "survival_std": 0.0,
+          "per_seed": [
+            {
+              "mean_return": 2362.331298828125,
+              "survival_rate": 0.0,
+              "mean_survival_s": 16.648876953125
+            },
+            {
+              "mean_return": 2215.1640625,
+              "survival_rate": 0.0,
+              "mean_survival_s": 15.76619140625
+            },
+            {
+              "mean_return": 2195.6904296875,
+              "survival_rate": 0.0,
+              "mean_survival_s": 15.446904296875001
+            }
+          ]
+        },
+        "dr_pkt_queue": {
+          "return_mean": 1163.5294291178386,
+          "return_std": 675.3547590292675,
+          "survival_mean": 0.0,
+          "survival_std": 0.0,
+          "per_seed": [
+            {
+              "mean_return": 1303.1087646484375,
+              "survival_rate": 0.0,
+              "mean_survival_s": 19.82634765625
+            },
+            {
+              "mean_return": 429.2909240722656,
+              "survival_rate": 0.0,
+              "mean_survival_s": 20.0
+            },
+            {
+              "mean_return": 1758.1885986328125,
+              "survival_rate": 0.0,
+              "mean_survival_s": 19.469765625
+            }
+          ]
+        }
+      },
+      "buf60": {
+        "static_pkt_queue": {
+          "return_mean": 2146.99951171875,
+          "return_std": 281.1590288734462,
+          "survival_mean": 0.0,
+          "survival_std": 0.0,
+          "per_seed": [
+            {
+              "mean_return": 2315.61279296875,
+              "survival_rate": 0.0,
+              "mean_survival_s": 17.240146484375
+            },
+            {
+              "mean_return": 2302.95849609375,
+              "survival_rate": 0.0,
+              "mean_survival_s": 18.086875
+            },
+            {
+              "mean_return": 1822.42724609375,
+              "survival_rate": 0.0,
+              "mean_survival_s": 13.494023437500001
+            }
+          ]
+        },
+        "dr_pkt_queue": {
+          "return_mean": 501.5140686035156,
+          "return_std": 172.50665321716014,
+          "survival_mean": 0.0,
+          "survival_std": 0.0,
+          "per_seed": [
+            {
+              "mean_return": 584.4647216796875,
+              "survival_rate": 0.0,
+              "mean_survival_s": 19.9612890625
+            },
+            {
+              "mean_return": 303.2014465332031,
+              "survival_rate": 0.0,
+              "mean_survival_s": 19.9812890625
+            },
+            {
+              "mean_return": 616.8760375976562,
+              "survival_rate": 0.0,
+              "mean_survival_s": 20.0
+            }
+          ]
+        }
+      }
+    }
+  },
+  "part3_burstiness_diagnostic": {
+    "original": {
+      "raw_mean_ms": 29.83391284942627,
+      "raw_p95_ms": 55.0,
+      "raw_late_pct": 7.785693556070328,
+      "pkt_queue_stats": {
+        "mean_age_ms": 45.99398422241211,
+        "p95_age_ms": 50.0,
+        "max_age_ms": 100.0,
+        "late_age_rate": 0.07781632989645004,
+        "pkt_late_rate": 0.07779375463724136,
+        "hold_rate": 0.05123431235551834,
+        "overflow_rate": 0.0
+      },
+      "return_mean": 2257.7285970052085,
+      "return_std": 91.11036996533123,
+      "survival_mean": 0.0,
+      "survival_std": 0.0
+    },
+    "shuffled": {
+      "raw_mean_ms": 29.83391284942627,
+      "raw_p95_ms": 55.0,
+      "raw_late_pct": 7.785693556070328,
+      "pkt_queue_stats": {
+        "mean_age_ms": 45.41267776489258,
+        "p95_age_ms": 50.0,
+        "max_age_ms": 65.0,
+        "late_age_rate": 0.07785215228796005,
+        "pkt_late_rate": 0.07785657048225403,
+        "hold_rate": 0.07579931616783142,
+        "overflow_rate": 0.0
+      },
+      "return_mean": 2637.0201009114585,
+      "return_std": 90.13192807654448,
+      "survival_mean": 0.0,
+      "survival_std": 0.0
+    },
+    "clustered": {
+      "raw_mean_ms": 29.83391284942627,
+      "raw_p95_ms": 55.0,
+      "raw_late_pct": 7.785693556070328,
+      "pkt_queue_stats": {
+        "mean_age_ms": 46.077999114990234,
+        "p95_age_ms": 55.0,
+        "max_age_ms": 100.0,
+        "late_age_rate": 0.07824817299842834,
+        "pkt_late_rate": 0.07824817299842834,
+        "hold_rate": 0.012215498834848404,
+        "overflow_rate": 0.0
+      },
+      "return_mean": 2257.2899576822915,
+      "return_std": 91.12736428635968,
+      "survival_mean": 0.0,
+      "survival_std": 0.0
+    }
+  }
+}

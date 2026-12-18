@@ -1,0 +1,151 @@
+{
+  "native_experts": [
+    {
+      "delay_ms": 0,
+      "jitter_ms": 0,
+      "mean_return": 2968.68505859375,
+      "survival_rate": 0.0,
+      "mean_survival_s": 18.72822265625,
+      "mean_theta_rad": 0.417823851108551,
+      "mean_theta_deg": 23.939543248422478,
+      "mean_margin_rad": 0.032072827219963074,
+      "mean_margin_deg": 1.8376376367561893
+    },
+    {
+      "delay_ms": 20,
+      "jitter_ms": 0,
+      "mean_return": 3137.25927734375,
+      "survival_rate": 0.0,
+      "mean_survival_s": 19.92314453125,
+      "mean_theta_rad": 0.42626407742500305,
+      "mean_theta_deg": 24.423132594490426,
+      "mean_margin_rad": 0.023692596703767776,
+      "mean_margin_deg": 1.3574857968314595
+    },
+    {
+      "delay_ms": 40,
+      "jitter_ms": 0,
+      "mean_return": 2546.4501953125,
+      "survival_rate": 0.0,
+      "mean_survival_s": 15.872841796875,
+      "mean_theta_rad": 0.42686593532562256,
+      "mean_theta_deg": 24.45761651206253,
+      "mean_margin_rad": 0.02307131700217724,
+      "mean_margin_deg": 1.3218890920331745
+    },
+    {
+      "delay_ms": 60,
+      "jitter_ms": 0,
+      "mean_return": 2797.649169921875,
+      "survival_rate": 0.0,
+      "mean_survival_s": 19.19044921875,
+      "mean_theta_rad": 0.4038621187210083,
+      "mean_theta_deg": 23.13959490792517,
+      "mean_margin_rad": 0.045993365347385406,
+      "mean_margin_deg": 2.6352257200084352
+    },
+    {
+      "delay_ms": 80,
+      "jitter_ms": 0,
+      "mean_return": 622.2833862304688,
+      "survival_rate": 0.0,
+      "mean_survival_s": 4.08724609375,
+      "mean_theta_rad": 0.374184250831604,
+      "mean_theta_deg": 21.439178332915475,
+      "mean_margin_rad": 0.07521533966064453,
+      "mean_margin_deg": 4.309521517197886
+    }
+  ],
+  "zero_expert_cross": [
+    {
+      "delay_ms": 0,
+      "jitter_ms": 0,
+      "mean_return": 3011.630126953125,
+      "survival_rate": 0.0,
+      "mean_survival_s": 18.9981640625,
+      "mean_theta_rad": 0.4201386570930481,
+      "mean_theta_deg": 24.072171861725785,
+      "mean_margin_rad": 0.02974117547273636,
+      "mean_margin_deg": 1.7040438323457943
+    },
+    {
+      "delay_ms": 20,
+      "jitter_ms": 0,
+      "mean_return": 272.21942138671875,
+      "survival_rate": 0.0,
+      "mean_survival_s": 1.7929296875,
+      "mean_theta_rad": 0.32640567421913147,
+      "mean_theta_deg": 18.701667541878336,
+      "mean_margin_rad": 0.12136483937501907,
+      "mean_margin_deg": 6.953693077471745
+    },
+    {
+      "delay_ms": 40,
+      "jitter_ms": 0,
+      "mean_return": -11.67367172241211,
+      "survival_rate": 0.0,
+      "mean_survival_s": 0.145751953125,
+      "mean_theta_rad": 0.18267497420310974,
+      "mean_theta_deg": 10.466505044499376,
+      "mean_margin_rad": 0.2646283805370331,
+      "mean_margin_deg": 15.162089344153893
+    },
+    {
+      "delay_ms": 60,
+      "jitter_ms": 0,
+      "mean_return": -13.114055633544922,
+      "survival_rate": 0.0,
+      "mean_survival_s": 0.1353515625,
+      "mean_theta_rad": 0.16852949559688568,
+      "mean_theta_deg": 9.65602882117014,
+      "mean_margin_rad": 0.2782108187675476,
+      "mean_margin_deg": 15.940305730259514
+    },
+    {
+      "delay_ms": 80,
+      "jitter_ms": 0,
+      "mean_return": -13.501352310180664,
+      "survival_rate": 0.0,
+      "mean_survival_s": 0.132607421875,
+      "mean_theta_rad": 0.16529834270477295,
+      "mean_theta_deg": 9.47089739749059,
+      "mean_margin_rad": 0.2816813886165619,
+      "mean_margin_deg": 16.139154735113387
+    }
+  ],
+  "jitter_comparison": {
+    "unbuffered_30pm20": {
+      "delay_ms": 30,
+      "jitter_ms": 20,
+      "mean_return": 509.578369140625,
+      "survival_rate": 0.0,
+      "mean_survival_s": 3.1867382812500002,
+      "mean_theta_rad": 0.4095020890235901,
+      "mean_theta_deg": 23.462741402842227,
+      "mean_margin_rad": 0.04034517705440521,
+      "mean_margin_deg": 2.3116083689254694
+    },
+    "buffered_60ms": {
+      "delay_ms": 60,
+      "jitter_ms": 0,
+      "mean_return": 2746.239501953125,
+      "survival_rate": 0.0,
+      "mean_survival_s": 18.844619140625,
+      "mean_theta_rad": 0.4014786183834076,
+      "mean_theta_deg": 23.003030398112642,
+      "mean_margin_rad": 0.04835905134677887,
+      "mean_margin_deg": 2.770769543426869
+    },
+    "overbuffered_80ms": {
+      "delay_ms": 80,
+      "jitter_ms": 0,
+      "mean_return": 626.6406860351562,
+      "survival_rate": 0.0,
+      "mean_survival_s": 4.1219921875,
+      "mean_theta_rad": 0.3746830224990845,
+      "mean_theta_deg": 21.467755844402806,
+      "mean_margin_rad": 0.07472822070121765,
+      "mean_margin_deg": 4.28161165670192
+    }
+  }
+}
