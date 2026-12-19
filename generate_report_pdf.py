@@ -200,7 +200,7 @@ def add_header_footer(canvas, doc):
         canvas.setFont("Times-Italic", 8.5)
         canvas.setFillColor(MUTED)
         canvas.drawString(MARGIN_L, PAGE_H - 0.50 * inch, "Be Friends With Latency: Deterministic Buffering vs. Stochastic Jitter in 200Hz Control")
-        canvas.drawRightString(PAGE_W - MARGIN_R, PAGE_H - 0.50 * inch, "ruixi  |  Technical Report")
+        canvas.drawRightString(PAGE_W - MARGIN_R, PAGE_H - 0.50 * inch, "Wang Zuozhi  |  Technical Report")
         canvas.setStrokeColor(BORDER)
         canvas.setLineWidth(0.5)
         canvas.line(MARGIN_L, PAGE_H - 0.56 * inch, PAGE_W - MARGIN_R, PAGE_H - 0.56 * inch)
@@ -283,7 +283,7 @@ def build_pdf():
         topMargin=MARGIN_T,
         bottomMargin=MARGIN_B,
         title="Be Friends With Latency: Deterministic Buffering vs. Stochastic Jitter in 200Hz Real-Time Control",
-        author="ruixi",
+        author="Wang Zuozhi",
     )
 
     story = []
@@ -297,7 +297,7 @@ def build_pdf():
         "An Empirical Study Across Predictable Discrete Dynamics and Perturbed Continuous Unstable Systems",
         styles["subtitle"],
     ))
-    story.append(Paragraph("ruixi", styles["author"]))
+    story.append(Paragraph("Wang Zuozhi", styles["author"]))
     story.append(Paragraph("Technical Report  |  Working Draft for Advisor Review  |  December 2026", styles["affiliation"]))
 
     # ── Abstract Box ──

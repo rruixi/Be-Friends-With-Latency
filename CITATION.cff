@@ -3,8 +3,8 @@ message: "If you use this codebase, benchmark, or technical report, please cite 
 title: "Be Friends With Latency: Deterministic Buffering vs. Stochastic Jitter in 200Hz Real-Time Closed-Loop Control"
 type: software
 authors:
-  - alias: "ruixi"
-    name: "ruixi"
+  - family-names: "Wang"
+    given-names: "Zuozhi"
 repository-code: "https://github.com/rruixi/Be-Friends-With-Latency"
 url: "https://github.com/rruixi/Be-Friends-With-Latency"
 abstract: >-

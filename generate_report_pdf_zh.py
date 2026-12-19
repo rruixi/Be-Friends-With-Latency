@@ -113,7 +113,7 @@ def add_header_footer(canvas, doc):
         canvas.setFont("MSYH", 8.0)
         canvas.setFillColor(MUTED)
         canvas.drawString(MARGIN_L, PAGE_H - 0.48 * inch, "Be Friends With Latency（与延迟做朋友）：200Hz 实时闭环控制中的确定性缓冲与随机抖动研究")
-        canvas.drawRightString(PAGE_W - MARGIN_R, PAGE_H - 0.48 * inch, "ruixi  |  技术报告")
+        canvas.drawRightString(PAGE_W - MARGIN_R, PAGE_H - 0.48 * inch, "Wang Zuozhi  |  技术报告")
         canvas.setStrokeColor(BORDER)
         canvas.setLineWidth(0.5)
         canvas.line(MARGIN_L, PAGE_H - 0.54 * inch, PAGE_W - MARGIN_R, PAGE_H - 0.54 * inch)
@@ -175,14 +175,14 @@ def build_pdf():
         OUT_PDF, pagesize=letter,
         leftMargin=MARGIN_L, rightMargin=MARGIN_R, topMargin=MARGIN_T, bottomMargin=MARGIN_B,
         title="Be Friends With Latency（与延迟做朋友）：200Hz 实时闭环控制中的确定性缓冲与随机抖动研究",
-        author="ruixi",
+        author="Wang Zuozhi",
     )
     story = []
 
     # 标题
     story.append(Paragraph("Be Friends With Latency（与延迟做朋友）：<br/>200Hz 实时闭环控制中的确定性缓冲与随机抖动研究", styles["title"]))
     story.append(Paragraph("从可预判离散动力学到突发阵风连续不稳定系统的两阶段实证与逐包队列审计", styles["subtitle"]))
-    story.append(Paragraph("ruixi", styles["author"]))
+    story.append(Paragraph("Wang Zuozhi", styles["author"]))
     story.append(Paragraph("技术报告  |  2026 年 12 月", styles["affiliation"]))
 
     # 摘要框
