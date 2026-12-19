@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this codebase, benchmark, or technical report, please cite it as below."
+title: "Be Friends With Latency: Deterministic Buffering vs. Stochastic Jitter in 200Hz Real-Time Closed-Loop Control"
+type: software
+authors:
+  - alias: "ruixi"
+    name: "ruixi"
+repository-code: "https://github.com/rruixi/Be-Friends-With-Latency"
+url: "https://github.com/rruixi/Be-Friends-With-Latency"
+abstract: >-
+  A two-stage empirical study at 200Hz (dt = 5 ms) investigating when receiver-side
+  deterministic playout buffering outperforms unbuffered stochastic jitter and
+  jitter-randomized reinforcement learning (Jitter-DR PPO) across predictable discrete
+  dynamics (Flappy Bird) and gust-perturbed continuous unstable dynamics (Wind Pendulum),
+  including packet-level event queue audits and equal-quantile burstiness diagnostics.
+keywords:
+  - real-time control
+  - reinforcement learning
+  - latency jitter
+  - playout buffer
+  - networked control systems
+  - inverted pendulum
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-19"
