@@ -3,6 +3,7 @@
 **Deterministic Buffering vs. Stochastic Jitter in 200Hz Real-Time Closed-Loop Control**  
 Author: `ruixi`
 
+[![DOI](https://zenodo.org/badge/github/1502049051.svg)](https://doi.org/10.5281/zenodo.25419487)
 [![English Report](https://img.shields.io/badge/Report-English%20PDF-1B365D)](./Be_Friends_With_Latency_Technical_Report.pdf)
 [![Chinese Report](https://img.shields.io/badge/Report-中文技术报告%20PDF-2563EB)](./Be_Friends_With_Latency_Technical_Report_ZH.pdf)
 
